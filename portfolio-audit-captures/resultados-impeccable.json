@@ -1,0 +1,295 @@
+{
+  "command": "impeccable detect --json",
+  "source": {
+    "target": "src",
+    "findings": [
+      {
+        "antipattern": "side-tab",
+        "name": "Side-tab accent border",
+        "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+        "severity": "warning",
+        "category": "slop",
+        "file": "C:\\Users\\Usuario\\Documents\\portfolio\\src\\app\\globals.css",
+        "line": 434,
+        "snippet": "border-left: 3px solid var(--accent)",
+        "importedBy": [
+          "layout.tsx"
+        ]
+      },
+      {
+        "antipattern": "codex-grid-background",
+        "name": "Decorative grid-line background",
+        "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+        "severity": "advisory",
+        "category": "slop",
+        "file": "C:\\Users\\Usuario\\Documents\\portfolio\\src\\app\\globals.css",
+        "line": 185,
+        "snippet": "two-axis grid-line gradient background",
+        "advisory": true,
+        "importedBy": [
+          "layout.tsx"
+        ]
+      }
+    ]
+  },
+  "rendered": [
+    {
+      "target": "http://127.0.0.1:3189/es",
+      "viewport": "1440x900",
+      "findings": [
+        {
+          "antipattern": "straggler",
+          "name": "Straggler",
+          "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.",
+          "severity": "advisory",
+          "category": "quality",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "\"errores.\" alone on the last of 3 lines (25% of the measure)",
+          "advisory": true,
+          "selector": "ol.process-list > li:nth-of-type(4) > div > p"
+        },
+        {
+          "antipattern": "straggler",
+          "name": "Straggler",
+          "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.",
+          "severity": "advisory",
+          "category": "quality",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "\"funcional.\" alone on the last of 2 lines (10% of the measure)",
+          "advisory": true,
+          "selector": "p.process-note"
+        },
+        {
+          "antipattern": "side-tab",
+          "name": "Side-tab accent border",
+          "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "border-left: 3px + border-radius: 13px",
+          "selector": "article.education-card"
+        },
+        {
+          "antipattern": "overused-font",
+          "name": "Overused font",
+          "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "Primary font: geist (64% of text)",
+          "selector": "body"
+        },
+        {
+          "antipattern": "radial-halo",
+          "name": "Radial-gradient background halo",
+          "description": "A chromatic radial-gradient wash — saturated at the center, fading to transparent — used as a decorative background glow on a dark page. Same tell as glowing shadows, drawn with a gradient instead of a shadow. Ground the surface with a solid or subtly shifted background instead.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "radial-gradient halo (#13274a → transparent) on dark page",
+          "selector": "body"
+        },
+        {
+          "antipattern": "nested-cards",
+          "name": "Nested cards",
+          "description": "Cards inside cards create visual noise and excessive depth. Flatten the hierarchy — use spacing, typography, and dividers instead of nesting containers.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "Card inside card",
+          "selector": "section.resume-card"
+        }
+      ]
+    },
+    {
+      "target": "http://127.0.0.1:3189/es",
+      "viewport": "768x1024",
+      "findings": [
+        {
+          "antipattern": "straggler",
+          "name": "Straggler",
+          "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.",
+          "severity": "advisory",
+          "category": "quality",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "\"funcional.\" alone on the last of 2 lines (10% of the measure)",
+          "advisory": true,
+          "selector": "p.process-note"
+        },
+        {
+          "antipattern": "side-tab",
+          "name": "Side-tab accent border",
+          "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "border-left: 3px + border-radius: 13px",
+          "selector": "article.education-card"
+        },
+        {
+          "antipattern": "unbalanced-heading",
+          "name": "Unbalanced heading",
+          "description": "This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.",
+          "severity": "advisory",
+          "category": "quality",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "last of 2 lines is 33% as wide as the line above",
+          "advisory": true,
+          "selector": "article.education-card > div > h3"
+        },
+        {
+          "antipattern": "straggler",
+          "name": "Straggler",
+          "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.",
+          "severity": "advisory",
+          "category": "quality",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "\"profesional.\" alone on the last of 2 lines (15% of the measure)",
+          "advisory": true,
+          "selector": "div.resume-heading > div > p"
+        },
+        {
+          "antipattern": "overused-font",
+          "name": "Overused font",
+          "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "Primary font: geist (64% of text)",
+          "selector": "body"
+        },
+        {
+          "antipattern": "radial-halo",
+          "name": "Radial-gradient background halo",
+          "description": "A chromatic radial-gradient wash — saturated at the center, fading to transparent — used as a decorative background glow on a dark page. Same tell as glowing shadows, drawn with a gradient instead of a shadow. Ground the surface with a solid or subtly shifted background instead.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "radial-gradient halo (#13274a → transparent) on dark page",
+          "selector": "body"
+        },
+        {
+          "antipattern": "nested-cards",
+          "name": "Nested cards",
+          "description": "Cards inside cards create visual noise and excessive depth. Flatten the hierarchy — use spacing, typography, and dividers instead of nesting containers.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "Card inside card",
+          "selector": "section.resume-card"
+        }
+      ]
+    },
+    {
+      "target": "http://127.0.0.1:3189/es",
+      "viewport": "390x844",
+      "findings": [
+        {
+          "antipattern": "straggler",
+          "name": "Straggler",
+          "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.",
+          "severity": "advisory",
+          "category": "quality",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "\"lavandería.\" alone on the last of 4 lines (26% of the measure)",
+          "advisory": true,
+          "selector": "article.showcase-slide:nth-of-type(1) > div.showcase-copy > p.showcase-summary"
+        },
+        {
+          "antipattern": "straggler",
+          "name": "Straggler",
+          "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.",
+          "severity": "advisory",
+          "category": "quality",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "\"interfaces.\" alone on the last of 2 lines (26% of the measure)",
+          "advisory": true,
+          "selector": "ol.process-list > li:nth-of-type(3) > div > p"
+        },
+        {
+          "antipattern": "straggler",
+          "name": "Straggler",
+          "description": "The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.",
+          "severity": "advisory",
+          "category": "quality",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "\"funcional.\" alone on the last of 3 lines (18% of the measure)",
+          "advisory": true,
+          "selector": "p.process-note"
+        },
+        {
+          "antipattern": "side-tab",
+          "name": "Side-tab accent border",
+          "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "border-left: 3px + border-radius: 13px",
+          "selector": "article.education-card"
+        },
+        {
+          "antipattern": "unbalanced-heading",
+          "name": "Unbalanced heading",
+          "description": "This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.",
+          "severity": "advisory",
+          "category": "quality",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "last of 2 lines is 33% as wide as the line above",
+          "advisory": true,
+          "selector": "article.education-card > div > h3"
+        },
+        {
+          "antipattern": "overused-font",
+          "name": "Overused font",
+          "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "Primary font: geist (64% of text)",
+          "selector": "body"
+        },
+        {
+          "antipattern": "radial-halo",
+          "name": "Radial-gradient background halo",
+          "description": "A chromatic radial-gradient wash — saturated at the center, fading to transparent — used as a decorative background glow on a dark page. Same tell as glowing shadows, drawn with a gradient instead of a shadow. Ground the surface with a solid or subtly shifted background instead.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "radial-gradient halo (#13274a → transparent) on dark page",
+          "selector": "body"
+        },
+        {
+          "antipattern": "nested-cards",
+          "name": "Nested cards",
+          "description": "Cards inside cards create visual noise and excessive depth. Flatten the hierarchy — use spacing, typography, and dividers instead of nesting containers.",
+          "severity": "warning",
+          "category": "slop",
+          "file": "http://127.0.0.1:3189/es",
+          "line": 0,
+          "snippet": "Card inside card",
+          "selector": "section.resume-card"
+        }
+      ]
+    }
+  ]
+}
