@@ -49,3 +49,5 @@ Thumbs.db
 
 # Original screenshots kept outside the publishable site
 /portfolio-assets-private/
+
+debug.log

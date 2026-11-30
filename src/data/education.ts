@@ -6,18 +6,15 @@ export type Education = {
   institution: string;
   startYear: number;
   endYear: number;
-  status: "closing" | "completed" | "degreeAwarded";
-  areas: LocalizedContent<string[]>;
+  description: LocalizedContent;
 };
 
 export type Certification = {
-  title: LocalizedContent;
+  title: string | LocalizedContent;
   institution?: string;
   year: number;
-  category: "course" | "program" | "language";
-  document?: string;
+  category: "course" | "professional" | "language";
   verificationUrl?: string;
-  credentialId?: string;
 };
 
 export const education: Education = {
@@ -25,18 +22,15 @@ export const education: Education = {
   institution: "Instituto Superior Brigadier López",
   startYear: 2024,
   endYear: 2026,
-  status: "completed",
-  areas: l(
-    ["Desarrollo de software", "Bases de datos", "Análisis de sistemas", "Ingeniería de software", "Arquitectura de aplicaciones", "Sistemas de gestión"],
-    ["Software development", "Databases", "Systems analysis", "Software engineering", "Application architecture", "Business management systems"],
+  description: l(
+    "Formación integral en ingeniería de software, análisis de requerimientos, diseño de sistemas, arquitectura de aplicaciones y bases de datos relacionales",
+    "Comprehensive training in software engineering, requirements analysis, systems design, application architecture, and relational databases",
   ),
 };
 
 export const certifications: Certification[] = [
-  { title: l("Amazon Junior Software Developer", "Amazon Junior Software Developer"), institution: "Amazon · Coursera", year: 2025, category: "program" },
-  { title: l("Python Development", "Python Development"), institution: "Microsoft · Coursera", year: 2025, category: "program" },
-  { title: l("GeneXus WorkWithPlus", "GeneXus WorkWithPlus"), year: 2026, category: "course" },
+  { title: "Amazon Junior Software Developer", institution: "Amazon / Coursera", year: 2025, category: "professional" },
+  { title: "Microsoft Python Development", institution: "Microsoft / Coursera", year: 2025, category: "professional" },
+  { title: "GeneXus WorkWithPlus", year: 2026, category: "course" },
   { title: l("Inglés intermedio B1", "Intermediate English (B1)"), institution: "Centro Universitario de Idiomas", year: 2025, category: "language" },
-  { title: l("Formación en Python", "Python training"), institution: "Santander Open Academy", year: 2024, category: "course" },
-  { title: l("Formación en Excel", "Excel training"), institution: "Santander Open Academy", year: 2024, category: "course" },
 ];

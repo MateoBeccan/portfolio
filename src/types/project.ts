@@ -14,6 +14,16 @@ export type ProjectImage = {
   size?: { width: number; height: number };
 };
 
+type StudyEntry = { title: LocalizedContent; description: LocalizedContent };
+
+export type EngineeringStudy = {
+  analysis: LocalizedContent;
+  modules: StudyEntry[];
+  implementation: LocalizedContent<string[]>;
+  rules: StudyEntry[];
+  results: LocalizedContent<string[]>;
+};
+
 export type Project = {
   slug: string;
   title: Technology;
@@ -32,7 +42,7 @@ export type Project = {
   solution: LocalizedContent;
   role?: LocalizedContent;
   architecture?: { steps: Technology[]; description: LocalizedContent };
-  developmentApproach?: LocalizedContent;
+  engineeringStudy?: EngineeringStudy;
   flow?: Technology[];
   dataModel?: LocalizedContent<string[]>;
   features?: { stage: Implementation; items: LocalizedContent<string[]> }[];

@@ -41,7 +41,11 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       <About locale={lang} />
       <Projects locale={lang} />
       <Skills locale={lang} />
-      <Methodology locale={lang} />
+      <Methodology
+        locale={lang}
+        translations={{ es: dictionaries.es.process, en: dictionaries.en.process }}
+        galleryCopy={dictionaries[lang].ui}
+      />
       <Education locale={lang} />
       <Contact locale={lang} resumes={resumes} />
     </main>

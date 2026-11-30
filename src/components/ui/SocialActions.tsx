@@ -7,14 +7,21 @@ import type { Locale } from "@/i18n/locales";
 const icons = { GitHub: FaGithub, LinkedIn: FaLinkedin };
 
 export default function SocialActions({ locale, contact = false }: { locale: Locale; contact?: boolean }) {
-  const copy = dictionaries[locale];
-  return (
-    <div className={contact ? "action-row" : "social-row"}>
-      {contact && profile.email && <a className="button primary" href={`mailto:${profile.email}`}><Mail size={17} aria-hidden="true" />{copy.contact.email}</a>}
-      {socialLinks.map(({ label, href }) => {
+  const links = contact ? [...socialLinks].sort((a, b) => Number(b.label === "LinkedIn") - Number(a.label === "LinkedIn")) : socialLinks;
+  const socials = (
+    <div className="social-row">
+      {links.map(({ label, href }) => {
         const Icon = icons[label];
-        return <a key={label} className={contact ? "button secondary" : undefined} href={href} target="_blank" rel="noopener noreferrer"><Icon size={17} aria-hidden="true" />{label}</a>;
+        return <a key={label} href={href} target="_blank" rel="noopener noreferrer" translate="no"><Icon size={17} aria-hidden="true" />{label}</a>;
       })}
+    </div>
+  );
+  if (!contact) return socials;
+
+  return (
+    <div className="contact-actions">
+      {profile.email && <a className="button primary" href={`mailto:${profile.email}`}><Mail size={17} aria-hidden="true" />{dictionaries[locale].contact.email}</a>}
+      {socials}
     </div>
   );
 }

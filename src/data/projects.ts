@@ -17,58 +17,133 @@ export const projects: Project[] = [
     category: "laundry",
     featured: true,
     status: "functional",
-    summary: l("Sistema de gestión desarrollado con GeneXus para centralizar pedidos, cobros, caja y consultas administrativas de una lavandería.", "A laundry management system built with GeneXus that brings orders, payment collection, cash operations, and administrative reporting into one place."),
-    description: l("Aplicación web de gestión empresarial que reúne en GeneXus el trabajo diario de una lavandería, desde el alta de pedidos con prendas y servicios hasta los cobros y la consulta de movimientos.", "A GeneXus business management web application that brings everyday laundry operations together, from creating orders with garments and services to recording payments and reviewing transactions."),
-    technologies: ["GeneXus"],
-    technicalHighlights: l(["Flujo de pedidos", "Control de cobros y caja"], ["Order workflow", "Payments and cash operations"]),
-    problem: l("Registrar pedidos y consultar cobros son tareas que comparten datos de clientes, prendas y servicios. La operación diaria necesita pasar del mostrador a la administración sin dispersar esa información.", "Entering orders and reviewing payments both rely on shared information about customers, garments, and services. Daily operations need a way to carry those details from the front desk into administration."),
-    solution: l("Un panel central reúne los accesos operativos y administrativos. El personal puede cargar pedidos, consultar los pendientes de cobro y abrir reportes de pedidos, compras y movimientos de caja.", "A central dashboard brings operational and administrative tasks together. Staff can create orders, review pending payments, and open reports on orders, purchases, and cash movements."),
-    features: [{ stage: "implemented", items: l(
-      ["Alta de pedidos con búsqueda de cliente, fecha de entrega y detalle de prendas, servicios y cantidades.",
-       "Consulta de pedidos pendientes de cobro y formulario para registrar un cobro sobre un pedido.",
-       "Consulta de caja con acciones de apertura y cierre. Menú de reportes con historiales de pedidos, compras y movimientos de caja.",
-       "Accesos administrativos a clientes, servicios, proveedores, insumos, compras, pagos y usuarios desde el panel."],
-      ["Order entry with customer search, delivery date, and line items for garments, services, and quantities.",
-       "A list of orders awaiting payment and a form for recording a payment against an order.",
-       "Cash register view with open and close actions. Reports menu with order, purchase, and cash movement histories.",
-       "Dashboard shortcuts to customers, services, suppliers, supplies, purchases, payments, and users."],
-    ) }],
-    flow: [
-      l("Buscar cliente", "Find customer"),
-      l("Cargar prendas y servicios", "Add garments and services"),
-      l("Guardar pedido", "Save order"),
-      l("Consultar y registrar cobro", "Review and record payment"),
-    ],
-    developmentApproach: l("El desarrollo low-code con GeneXus organiza la operación en vistas específicas para registrar pedidos, revisar cobros y consultar caja. El diseño separa la captura de datos de las vistas de consulta y reportes.", "Low-code development with GeneXus organizes the workflow into dedicated views for creating orders, reviewing payments, and checking cash operations. The interface separates data entry from review and reporting."),
-    businessRules: l(
-      ["El pedido identifica al cliente y reúne líneas con prenda, servicio y cantidad.", "La consulta de cobros pendientes muestra el saldo por pedido y permite abrir el registro de un cobro asociado."],
-      ["An order identifies the customer and groups line items by garment, service, and quantity.", "The pending payments view shows each order’s outstanding balance and links to its payment form."],
+    summary: l(
+      "Sistema integral de gestión empresarial desarrollado con GeneXus. Integra pedidos, cobros, compras y administración de caja, desde el análisis de requerimientos y modelado de datos hasta la implementación de reglas de negocio.",
+      "Business management system built with GeneXus. It brings orders, payment collection, purchasing, and cash management together, covering requirements analysis, data modeling, and business rule implementation.",
     ),
-    lessonsLearned: l(
-      ["Separar la carga del pedido de la consulta de cobros permite adaptar cada pantalla a su tarea y conservar el vínculo entre ambas operaciones."],
-      ["Separating order entry from payment review lets each screen focus on its task while keeping the two operations linked."],
+    description: l(
+      "Aplicación web desarrollada con GeneXus para gestionar pedidos, compras, cobros y caja.",
+      "A GeneXus web application for orders, purchasing, payment collection, and cash management.",
     ),
+    technologies: ["GeneXus 17", ".NET Framework", "SQL Server"],
+    technicalHighlights: l(["Trazabilidad de movimientos de caja"], ["Traceable cash movements"]),
+    problem: l(
+      "La lavandería necesitaba datos consistentes entre atención, compras y caja, y trazabilidad desde cada movimiento financiero hasta su origen.",
+      "The business needed shared records across customer service, purchasing, and cash management, with traceable financial movements.",
+    ),
+    solution: l(
+      "El personal registra cobros y pagos ya efectuados desde un panel interno.",
+      "Staff use an internal dashboard to record completed customer and supplier payments.",
+    ),
+    engineeringStudy: {
+      analysis: l(
+        "Relevé requerimientos funcionales y no funcionales e identifiqué actores y casos de uso. Modelé las entidades y sus relaciones y documenté los procesos y validaciones a nivel funcional y técnico.",
+        "I gathered functional and non-functional requirements, identified actors and use cases, modeled the entities and relationships, and wrote functional and technical documentation for workflows and validations.",
+      ),
+      modules: [
+        { title: l("Pedidos y servicios", "Orders and services"), description: l("Registro de prendas, servicios y fechas de entrega por pedido.", "Record garments, services, and delivery dates for each order.") },
+        { title: l("Cobros", "Payment collection"), description: l("Consulta de saldos pendientes y registro de cobros.", "Review outstanding balances and record customer payments.") },
+        { title: l("Caja", "Cash management"), description: l("Apertura, cierre e historial de ingresos y egresos.", "Open and close the register and review inflows and outflows.") },
+        { title: l("Compras y proveedores", "Purchasing and suppliers"), description: l("Gestión de proveedores, insumos, compras y pagos.", "Manage suppliers, supplies, purchases, and payments.") },
+        { title: l("Seguridad", "Security"), description: l("Autenticación y control de acceso para usuarios internos.", "Authentication and access control for internal users.") },
+        { title: l("Reportes", "Reporting"), description: l("Historiales de pedidos, compras y movimientos de caja.", "Review order, purchase, and cash movement histories.") },
+      ],
+      implementation: l(
+        [
+          "El sistema sigue un enfoque basado en modelos. Usa Transactions y Business Components para la persistencia e integridad de datos, Procedures para centralizar la lógica de negocio y Web Panels para implementar interfaces operativas personalizadas.",
+          "La solución combina componentes reutilizables, validaciones de negocio y control transaccional para mantener la consistencia de las operaciones.",
+        ],
+        [
+          "The system follows a model-driven approach. Transactions and Business Components handle data persistence and integrity, Procedures centralize business logic, and Web Panels provide interfaces tailored to daily operations.",
+          "Reusable components, business validations, and transaction controls keep operations consistent.",
+        ],
+      ),
+      rules: [
+        {
+          title: l("Gestión de pedidos", "Order validation"),
+          description: l("Cada pedido exige un cliente válido y al menos una prenda con servicio y cantidad positiva. La entrega no puede preceder al ingreso.", "An order requires a valid customer and at least one garment line with a service and a positive quantity. Delivery cannot precede intake."),
+        },
+        {
+          title: l("Control de saldos", "Outstanding balances"),
+          description: l("El saldo se calcula restando los cobros o pagos ya registrados al total. Solo se aceptan importes positivos hasta cubrir ese saldo.", "The system subtracts recorded payments from the total to calculate the outstanding balance. It accepts positive amounts up to that balance."),
+        },
+        {
+          title: l("Control financiero", "Cash controls"),
+          description: l("Los cobros y pagos requieren una caja abierta. Para pagar en efectivo a proveedores, la caja debe tener fondos suficientes.", "Customer and supplier payments require an open register. Cash payments to suppliers also require sufficient cash on hand."),
+        },
+        {
+          title: l("Integridad transaccional", "Transactional integrity"),
+          description: l("Commit confirma los cambios del registro. Si falla el guardado del cobro o pago asociado, Rollback revierte el movimiento de caja.", "Commit persists the changes. If saving the linked customer or supplier payment fails, Rollback reverses the cash movement."),
+        },
+        {
+          title: l("Trazabilidad de operaciones", "Transaction traceability"),
+          description: l("Cada cobro enlaza un pedido con un ingreso de caja y cada pago enlaza una compra con un egreso.", "Each customer payment links an order to an inflow, and each supplier payment links a purchase to an outflow."),
+        },
+        {
+          title: l("Arqueo de caja", "Cash reconciliation"),
+          description: l("Al cerrar la caja, el sistema calcula el efectivo esperado con el saldo inicial y los movimientos en efectivo, y registra la diferencia con el conteo.", "At closing, the system calculates expected cash from the opening balance and cash transactions, then records any difference from the cash counted."),
+        },
+      ],
+      results: l(
+        [
+          "El proyecto permitió transformar requerimientos empresariales en una solución funcional, consolidando competencias en análisis de sistemas, modelado relacional, implementación de lógica de negocio, integridad transaccional y documentación técnica.",
+          "La experiencia reforzó la importancia de comprender los procesos del negocio antes de diseñar e implementar una solución de software.",
+        ],
+        [
+          "The project turned business requirements into a working system and deepened my skills in systems analysis, relational modeling, business logic, transactional integrity, and technical documentation.",
+          "It reinforced the importance of understanding business processes before designing and implementing software.",
+        ],
+      ),
+    },
     screenshots: [
       {
         src: "/projects/lavanderia/panel.webp",
-        title: l("Panel de operaciones", "Operations dashboard"),
+        title: l("Panel central de operaciones", "Central operations dashboard"),
         alt: l("Panel principal con accesos a nuevo pedido, caja y gestión administrativa.", "Main dashboard with shortcuts to new orders, cash operations, and administration."),
-        caption: l("El panel separa accesos rápidos, administración y reportes.", "The dashboard groups shortcuts, administration, and reporting."),
+        caption: l("Acceso integrado a los módulos operativos, administrativos y financieros.", "One place to access operational, administrative, and financial modules."),
         size: { width: 1400, height: 1069 },
       },
       {
+        src: "/projects/lavanderia/login%20seguro.jpeg",
+        title: l("Autenticación y control de acceso", "Authentication and access control"),
+        alt: l("Pantalla de inicio de sesión del sistema de lavandería.", "Sign-in screen for the laundry management system."),
+        caption: l("El personal autorizado inicia sesión con sus credenciales.", "Authorized staff sign in with their credentials."),
+        size: { width: 1763, height: 844 },
+      },
+      {
         src: "/projects/lavanderia/pedido.webp",
-        title: l("Alta de pedido", "Order entry"),
+        title: l("Registro de pedidos", "Order entry"),
         alt: l("Formulario de alta con búsqueda de cliente, fecha de entrega y detalle de prendas, servicios y cobro.", "Order form with customer search, delivery date, and sections for garments, services, and payment."),
-        caption: l("El formulario reúne los datos de entrega y las líneas de servicio en una sola vista.", "The form brings delivery details and service line items together in one view."),
+        caption: l("Selección del cliente y carga de prendas, servicios y fechas de entrega.", "Select a customer and record garments, services, and delivery dates."),
         size: { width: 1400, height: 1171 },
       },
       {
+        src: "/projects/lavanderia/cobrar%20pedido.jpeg",
+        title: l("Gestión de cobros", "Payment collection"),
+        alt: l("Pantalla para cobrar un pedido de lavandería.", "Screen for collecting payment on a laundry order."),
+        caption: l("Consulta del saldo pendiente y registro del cobro en el pedido.", "Check the outstanding balance and record the payment against the order."),
+        size: { width: 1763, height: 844 },
+      },
+      {
+        src: "/projects/lavanderia/Consula%20de%20caja.jpeg",
+        title: l("Administración de caja", "Cash register management"),
+        alt: l("Pantalla de consulta de caja de la lavandería.", "Laundry cash register overview screen."),
+        caption: l("Apertura, cierre y seguimiento de los movimientos de caja.", "Open and close the register and track cash movements."),
+        size: { width: 1763, height: 1338 },
+      },
+      {
         src: "/projects/lavanderia/reportes.webp",
-        title: l("Historiales y reportes", "Histories and reports"),
+        title: l("Consultas y reportes", "History and reports"),
         alt: l("Menú con accesos a los historiales de pedidos, movimientos de caja y compras.", "Menu linking to order, cash movement, and purchase histories."),
-        caption: l("El menú da acceso a los tres historiales administrativos.", "The menu links to the three administrative histories."),
+        caption: l("Acceso a historiales y a información consolidada del negocio.", "Access transaction histories and consolidated business records."),
         size: { width: 1400, height: 670 },
+      },
+      {
+        src: "/projects/lavanderia/reporte%20de%20movimientos.png",
+        title: l("Reporte de movimientos financieros", "Cash transaction report"),
+        alt: l("Reporte con el listado de movimientos de caja.", "Report listing cash register transactions."),
+        caption: l("Historial de ingresos y egresos para rastrear cada movimiento.", "A history of inflows and outflows for tracing individual transactions."),
+        size: { width: 1917, height: 915 },
       },
     ],
   },
@@ -89,7 +164,7 @@ export const projects: Project[] = [
     role: l("Participé en el modelado, las reglas de negocio y el desarrollo de las vistas administrativas y los endpoints.", "I contributed to domain modeling, business rules, admin views, and API endpoints."),
     architecture: {
       steps: ["Vue.js", "Spring Boot REST / JHipster", l("Servicios de dominio", "Domain services"), "JPA / Hibernate", "MySQL"],
-      description: l("La interfaz Vue consume la API REST de un monolito Spring Boot generado con JHipster. Los servicios coordinan inventario, reservas y cobros. JPA/Hibernate persiste el dominio en MySQL y Liquibase versiona el esquema.", "The Vue interface consumes the REST API of a JHipster-generated Spring Boot monolith. Services coordinate inventory, reservations, and payments. JPA/Hibernate persists the domain in MySQL, and Liquibase versions the schema."),
+      description: l("La interfaz Vue.js consume la API REST de un monolito Spring Boot generado con JHipster. Los servicios coordinan inventario, reservas y cobros. JPA/Hibernate persiste el dominio en MySQL y Liquibase versiona el esquema.", "The Vue.js interface consumes the REST API of a JHipster-generated Spring Boot monolith. Services coordinate inventory, reservations, and payments. JPA/Hibernate persists the domain in MySQL, and Liquibase versions the schema."),
     },
     flow: [l("Seleccionar cliente", "Select customer"), l("Elegir unidad disponible", "Choose available unit"), l("Registrar pagos", "Record payments"), l("Confirmar reserva o venta", "Confirm reservation or sale")],
     features: [{ stage: "implemented", items: l(
@@ -135,7 +210,7 @@ export const projects: Project[] = [
     role: l("Implementé la API REST, el flujo de alquiler y pagos, la autenticación por roles y la integración de la interfaz Vue. El historial registra también mi trabajo sobre los códigos de ejemplar y la normalización de autores.", "I implemented the REST API, rental and payment workflows, role-based authentication, and Vue interface integration. The repository history also records my work on copy codes and normalized author records."),
     architecture: {
       steps: ["Vue.js / TypeScript", "REST / Spring Security", l("Controladores y DTO", "Controllers and DTOs"), l("Servicios de dominio", "Domain services"), "JPA / MySQL"],
-      description: l("La SPA Vue usa Axios para acceder a una API REST Spring Boot. Los controladores reciben DTO validados y los servicios transaccionales aplican las reglas de alquiler y pago. Spring Data JPA con Hibernate persiste en MySQL. Liquibase gestiona el esquema inicial y sus cambios.", "The Vue SPA uses Axios to call a Spring Boot REST API. Controllers accept validated DTOs, and transactional services enforce rental and payment rules. Spring Data JPA and Hibernate persist to MySQL. Liquibase manages the initial schema and later changes."),
+      description: l("La SPA Vue.js usa Axios para acceder a una API REST Spring Boot. Los controladores reciben DTO validados y los servicios transaccionales aplican las reglas de alquiler y pago. Spring Data JPA con Hibernate persiste en MySQL. Liquibase gestiona el esquema inicial y sus cambios.", "The Vue.js SPA uses Axios to call a Spring Boot REST API. Controllers accept validated DTOs, and transactional services enforce rental and payment rules. Spring Data JPA and Hibernate persist to MySQL. Liquibase manages the initial schema and later changes."),
     },
     flow: [l("Elegir cliente activo", "Choose active customer"), l("Seleccionar ejemplares", "Select physical copies"), l("Confirmar plazo y total", "Confirm due date and total"), l("Registrar pagos y devolución", "Record payments and return")],
     features: [{ stage: "implemented", items: l(
@@ -155,8 +230,8 @@ export const projects: Project[] = [
       ["Pessimistic locking in rental and payment transactions protects availability and balances against concurrent operations.", "Each rental line captures the daily rate when the rental is created. Migrations add copy codes and normalize author records."],
     ),
     security: l(
-      ["Spring Security autentica la API con JWT y utiliza BCrypt para las contraseñas. ADMIN y EMPLEADO comparten las operaciones habituales, con permisos exclusivos de administración para usuarios y acciones restringidas."],
-      ["Spring Security authenticates API requests with JWT and uses BCrypt for passwords. ADMIN and EMPLEADO can perform day-to-day operations, with user management and restricted actions reserved for administrators."],
+      ["Spring Security autentica la API con JWT y utiliza bcrypt para las contraseñas. ADMIN y EMPLEADO comparten las operaciones habituales, con permisos exclusivos de administración para usuarios y acciones restringidas."],
+      ["Spring Security authenticates API requests with JWT and uses bcrypt for passwords. ADMIN and EMPLEADO can perform day-to-day operations, with user management and restricted actions reserved for administrators."],
     ),
     testing: l(["El repositorio incluye pruebas de servicios, autenticación, autorización y migraciones Liquibase."], ["The repository includes service, authentication, authorization, and Liquibase migration tests."]),
     lessonsLearned: l(["Separar la obra de su unidad física facilita controlar disponibilidad. Guardar la tarifa histórica permite conservar el significado del total a lo largo del tiempo."], ["Separating bibliographic records from physical copies makes availability easier to track. Storing historical rates keeps the rental total meaningful over time."]),
