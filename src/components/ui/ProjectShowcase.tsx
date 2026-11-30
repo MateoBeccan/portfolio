@@ -60,7 +60,7 @@ export default function ProjectShowcase({ slides, locale, copy }: { slides: Show
                     ? <Image src={project.coverImage.src} alt="" width={96} height={56} />
                     : <Icon size={22} strokeWidth={1.5} />}
                 </span>
-                <span className="showcase-selector-title">{selectorTitle}</span>
+                <span className="showcase-selector-title" translate={!project.shortTitle && typeof project.title === "string" ? "no" : undefined}>{selectorTitle}</span>
                 {item === index && <span className="showcase-selected" aria-hidden="true"><Check size={13} strokeWidth={3} /></span>}
               </button>;
             })}
@@ -74,7 +74,7 @@ export default function ProjectShowcase({ slides, locale, copy }: { slides: Show
           <div className="showcase-controls" onKeyDown={selectWithKeyboard}>
             <span className="showcase-count" role="status">
               {position(index)} / {total}
-              <span className="sr-only"> · {typeof active.title === "string" ? active.title : active.title[locale]}</span>
+              <span className="sr-only" translate={typeof active.title === "string" ? "no" : undefined}> · {typeof active.title === "string" ? active.title : active.title[locale]}</span>
             </span>
             <button type="button" className="showcase-prev icon-button" aria-controls="showcase-stage"
               aria-label={copy.previous} onClick={() => move(-1)}><ArrowLeft size={20} aria-hidden="true" /></button>

@@ -1,0 +1,230 @@
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-block: clamp(20px, 3vw, 32px) clamp(16px, 2.4vw, 26px);
+}
+
+.tabs button {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+  min-width: 0;
+  padding: 8px 2px 11px;
+  border-radius: 4px;
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 650;
+  line-height: 1.25;
+  transition: color var(--ease);
+}
+
+.tabs button:hover {
+  color: var(--text);
+}
+
+.tabs button[aria-selected="true"] {
+  color: var(--accent);
+}
+
+.tabs button[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline: 0;
+  width: min(70%, 5rem);
+  height: 2px;
+  margin-inline: auto;
+  border-radius: 1px;
+  background: currentColor;
+}
+
+.marker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: .75rem var(--font-geist-mono), monospace;
+}
+
+.panels {
+  display: grid;
+  grid-template-rows: auto;
+}
+
+/* Overlap the panels so the longest copy sets the height at each width. */
+.panel {
+  display: grid;
+  grid-area: 1 / 1 / -1 / -1;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  grid-template-rows: subgrid;
+  align-items: center;
+  gap: clamp(18px, 3vw, 38px);
+  min-width: 0;
+  border-radius: var(--radius);
+}
+
+.panel[aria-hidden="true"] {
+  visibility: hidden;
+}
+
+.story h3 {
+  font-size: clamp(1.375rem, 2.6vw, 2.125rem);
+  letter-spacing: -.028em;
+  text-wrap: pretty;
+}
+
+.description {
+  margin-top: 10px;
+  max-width: 44ch;
+  color: var(--muted);
+}
+
+.project {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  margin-top: 4px;
+  color: var(--accent);
+  font-size: .875rem;
+  font-weight: 650;
+  text-underline-offset: 4px;
+}
+
+.project svg {
+  flex: none;
+}
+
+.project:hover,
+.evidence :global(.project-reference):hover {
+  text-decoration: underline;
+}
+
+.evidence {
+  --evidence-background: #f7f8fa;
+  min-width: 0;
+}
+
+.panel:is([id$="-implementation"], [id$="-validation"]) .evidence {
+  --evidence-background: #28292b;
+}
+
+.panel[id$="-design"] .evidence {
+  --evidence-background: #fff;
+}
+
+.evidence :global(.gallery) {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+.evidence :global(.gallery-frame),
+.evidence :global(.dialog-image) {
+  border-radius: var(--radius);
+  background: var(--evidence-background);
+  overflow: hidden;
+}
+
+.evidence :global(.gallery-frame) {
+  border: 1px solid var(--subtle-border);
+  cursor: zoom-in;
+}
+
+.evidence :global(.gallery-frame:focus-visible) {
+  outline-offset: 3px;
+}
+
+.evidence :global(.gallery-frame .icon-button) {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+}
+
+.evidence figcaption {
+  min-block-size: 2lh;
+  margin-top: 8px;
+  padding: 0;
+  font-size: .8125rem;
+  text-align: left;
+}
+
+.evidence :global(.dialog-caption) {
+  margin-bottom: 8px;
+}
+
+.note {
+  margin-top: clamp(14px, 2vw, 22px);
+  color: var(--muted);
+  font-size: .8125rem;
+}
+
+.note strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+@media (width < 760px) {
+  .panels {
+    grid-template-rows: auto auto;
+    gap: 14px;
+  }
+
+  .panel {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    row-gap: inherit;
+  }
+
+  .tabs {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .tabs button {
+    grid-column: span 2;
+    font-size: clamp(.72rem, 2.75vw, .875rem);
+  }
+
+  .tabs button:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+}
+
+@media (width < 360px) {
+  .tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tabs button:nth-child(n) {
+    grid-column: auto;
+  }
+
+  .tabs button:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .evidence figcaption {
+    min-block-size: 3lh;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .evidence :global(.gallery-frame img) {
+    animation: reveal 180ms ease-out;
+  }
+
+  @keyframes reveal {
+    from { opacity: .72; }
+    to { opacity: 1; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tabs button {
+    transition: none;
+  }
+}

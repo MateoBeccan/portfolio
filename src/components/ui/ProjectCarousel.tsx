@@ -7,10 +7,21 @@ import type { Dictionary } from "@/i18n/dictionary";
 import type { Locale } from "@/i18n/locales";
 import type { ProjectImage } from "@/types/project";
 import useHorizontalSwipe from "./useHorizontalSwipe";
+import TechnicalText from "./TechnicalText";
 
 type GalleryCopy = Pick<Dictionary["ui"], "previousImage" | "nextImage" | "openImage" | "close" | "image" | "gallery">;
 
-export default function ProjectCarousel({ images, locale, copy }: { images: ProjectImage[]; locale: Locale; copy: GalleryCopy }) {
+export default function ProjectCarousel({
+  images,
+  locale,
+  copy,
+  singleEvidence,
+}: {
+  images: ProjectImage[];
+  locale: Locale;
+  copy: GalleryCopy;
+  singleEvidence?: { sizes: string; originalLabel: string };
+}) {
   const [index, setIndex] = useState(0);
   const [expanded, setExpanded] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -48,12 +59,12 @@ export default function ProjectCarousel({ images, locale, copy }: { images: Proj
           dialog.current.showModal();
           setExpanded(true);
         }}>
-          <Image src={image.src} alt={image.alt[locale]} fill sizes="(max-width: 800px) 92vw, 850px" />
+          <Image src={image.src} alt={image.alt[locale]} fill sizes={singleEvidence?.sizes ?? "(max-width: 800px) 92vw, 850px"} />
           <span className="icon-button" aria-hidden="true"><Expand size={18} /></span>
         </a>
         <figcaption>
-          {image.title && <strong>{image.title[locale]}</strong>}
-          {image.caption?.[locale] ?? image.alt[locale]}
+          {image.title && <strong><TechnicalText>{image.title[locale]}</TechnicalText></strong>}
+          <TechnicalText>{image.caption?.[locale] ?? image.alt[locale]}</TechnicalText>
         </figcaption>
         {controls()}
       </figure>
@@ -63,7 +74,7 @@ export default function ProjectCarousel({ images, locale, copy }: { images: Proj
             <li key={item.src}>
               <button type="button" className="gallery-thumbnail" aria-pressed={position === index} onClick={() => setIndex(position)}>
                 <span className="gallery-thumbnail-image"><Image src={item.src} alt="" fill sizes="(max-width: 670px) 28vw, 280px" /></span>
-                <span>{item.title?.[locale]}</span>
+                <span>{item.title && <TechnicalText>{item.title[locale]}</TechnicalText>}</span>
               </button>
             </li>
           ))}
@@ -76,8 +87,15 @@ export default function ProjectCarousel({ images, locale, copy }: { images: Proj
         <div className="dialog-inner">
           <button className="icon-button dialog-close" type="button" aria-label={copy.close} onClick={() => dialog.current?.close()}><X size={21} aria-hidden="true" /></button>
           {expanded && <>
-            <div className="dialog-image" {...swipe}><Image src={image.src} alt={image.alt[locale]} fill sizes="(max-width: 1240px) 94vw, 1220px" /></div>
-            {image.title && <p className="dialog-caption">{image.title[locale]}</p>}
+            <div className="dialog-image" {...swipe}>
+              <Image src={image.src} alt={image.alt[locale]} fill sizes="(max-width: 1240px) 94vw, 1220px" unoptimized={Boolean(singleEvidence)} />
+            </div>
+            {image.title && <p className="dialog-caption"><TechnicalText>{image.title[locale]}</TechnicalText></p>}
+            {singleEvidence && (
+              <p className="dialog-caption">
+                <a className="project-reference" href={image.src} target="_blank" rel="noopener">{singleEvidence.originalLabel}</a>
+              </p>
+            )}
             {controls()}
           </>}
         </div>

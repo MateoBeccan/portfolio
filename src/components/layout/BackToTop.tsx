@@ -1,9 +1,9 @@
 "use client";
 
 import { ArrowUp } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
 
-export default function BackToTop({ label }: { label: string }) {
+export default function BackToTop({ href, label }: { href: string; label: string }) {
   const [pastTop, setPastTop] = useState(false);
   const [footerVisible, setFooterVisible] = useState(false);
 
@@ -24,16 +24,23 @@ export default function BackToTop({ label }: { label: string }) {
     };
   }, []);
 
-  function returnToTop() {
+  function returnToTop(event: MouseEvent<HTMLAnchorElement>) {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+
+    const home = document.getElementById("home");
+    if (!home && getComputedStyle(event.currentTarget).position !== "fixed") return;
+
+    event.preventDefault();
     const { hash, pathname, search } = window.location;
     if (hash) window.history.replaceState(window.history.state, "", pathname + search);
-    (document.getElementById("home") ?? document.getElementById("main-content"))?.focus({ preventScroll: true });
+    (home ?? document.getElementById("main-content"))?.focus({ preventScroll: true });
     window.scrollTo({ top: 0 });
   }
 
   return (
-    <button type="button" className="icon-button back-to-top" hidden={!pastTop || footerVisible} aria-label={label} onClick={returnToTop}>
-      <ArrowUp size={19} aria-hidden="true" />
-    </button>
+    <a href={href} className="back-to-top" data-floating={pastTop && !footerVisible} onClick={returnToTop}>
+      <span>{label}</span>
+      <ArrowUp size={17} aria-hidden="true" />
+    </a>
   );
 }

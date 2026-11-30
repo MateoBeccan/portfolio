@@ -3,6 +3,7 @@ import { Building2, Database, GitBranch, Server } from "lucide-react";
 import portrait from "../../../public/images/perfil.png";
 import ProjectReference from "@/components/ui/ProjectReference";
 import SectionTitle from "@/components/ui/SectionTitle";
+import TechnicalText from "@/components/ui/TechnicalText";
 import { getProjectBySlug } from "@/data/projects";
 import { dictionaries } from "@/i18n/dictionary";
 import type { Locale } from "@/i18n/locales";
@@ -21,7 +22,7 @@ export default function About({ locale }: { locale: Locale }) {
       <div className="wrap about-grid">
         <div className="about-copy">
           <SectionTitle title={about.title} />
-          {about.description.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          {about.description.map((paragraph) => <p key={paragraph}><TechnicalText>{paragraph}</TechnicalText></p>)}
         </div>
         <figure className="about-portrait">
           <Image
