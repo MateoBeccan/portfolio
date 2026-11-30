@@ -1,0 +1,340 @@
+[
+  {
+    "device": "escritorio",
+    "route": "/es",
+    "run": 1,
+    "status": 200,
+    "lcp": null,
+    "FCP": 2008,
+    "CLS": 0.0001,
+    "ttfb": 60,
+    "transfer": {
+      "js": 163692,
+      "img": 27020
+    },
+    "domNodes": 903
+  },
+  {
+    "device": "escritorio",
+    "route": "/es",
+    "run": 2,
+    "status": 200,
+    "lcp": {
+      "ms": 392,
+      "node": "EM",
+      "url": null
+    },
+    "FCP": 392,
+    "CLS": 0.0001,
+    "ttfb": 17,
+    "transfer": {
+      "js": 163692,
+      "img": 27020
+    },
+    "domNodes": 904
+  },
+  {
+    "device": "escritorio",
+    "route": "/es",
+    "run": 3,
+    "status": 200,
+    "lcp": {
+      "ms": 420,
+      "node": "EM",
+      "url": null
+    },
+    "FCP": 420,
+    "CLS": 0.0001,
+    "ttfb": 23,
+    "transfer": {
+      "js": 163692,
+      "img": 27020
+    },
+    "domNodes": 904
+  },
+  {
+    "device": "escritorio",
+    "route": "/es/projects/hogwarts-library",
+    "run": 1,
+    "status": 200,
+    "lcp": {
+      "ms": 456,
+      "node": "IMG",
+      "url": "http://127.0.0.1:3189/_next/image"
+    },
+    "FCP": 456,
+    "CLS": 0.0005,
+    "ttfb": 50,
+    "transfer": {
+      "js": 159842,
+      "img": 28158
+    },
+    "domNodes": 386
+  },
+  {
+    "device": "escritorio",
+    "route": "/es/projects/hogwarts-library",
+    "run": 2,
+    "status": 200,
+    "lcp": {
+      "ms": 280,
+      "node": "IMG",
+      "url": "http://127.0.0.1:3189/_next/image"
+    },
+    "FCP": 280,
+    "CLS": 0.0005,
+    "ttfb": 18,
+    "transfer": {
+      "js": 159842,
+      "img": 28158
+    },
+    "domNodes": 385
+  },
+  {
+    "device": "escritorio",
+    "route": "/es/projects/hogwarts-library",
+    "run": 3,
+    "status": 200,
+    "lcp": {
+      "ms": 292,
+      "node": "IMG",
+      "url": "http://127.0.0.1:3189/_next/image"
+    },
+    "FCP": 292,
+    "CLS": 0.0005,
+    "ttfb": 16,
+    "transfer": {
+      "js": 159842,
+      "img": 28158
+    },
+    "domNodes": 386
+  },
+  {
+    "device": "escritorio",
+    "route": "/es/projects/cityfix",
+    "run": 1,
+    "status": 200,
+    "lcp": {
+      "ms": 276,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 276,
+    "CLS": 0.0199,
+    "ttfb": 15,
+    "transfer": {
+      "js": 159842,
+      "img": 0
+    },
+    "domNodes": 300
+  },
+  {
+    "device": "escritorio",
+    "route": "/es/projects/cityfix",
+    "run": 2,
+    "status": 200,
+    "lcp": {
+      "ms": 260,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 260,
+    "CLS": 0.0199,
+    "ttfb": 17,
+    "transfer": {
+      "js": 159842,
+      "img": 0
+    },
+    "domNodes": 300
+  },
+  {
+    "device": "escritorio",
+    "route": "/es/projects/cityfix",
+    "run": 3,
+    "status": 200,
+    "lcp": {
+      "ms": 296,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 296,
+    "CLS": 0.0199,
+    "ttfb": 21,
+    "transfer": {
+      "js": 159842,
+      "img": 0
+    },
+    "domNodes": 300
+  },
+  {
+    "device": "movil",
+    "route": "/es",
+    "run": 1,
+    "status": 200,
+    "lcp": {
+      "ms": 2080,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 2080,
+    "CLS": 0,
+    "ttfb": 153,
+    "transfer": {
+      "js": 163692,
+      "img": 8842
+    },
+    "domNodes": 907
+  },
+  {
+    "device": "movil",
+    "route": "/es",
+    "run": 2,
+    "status": 200,
+    "lcp": {
+      "ms": 1232,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 916,
+    "CLS": 0.0002,
+    "ttfb": 153,
+    "transfer": {
+      "js": 163692,
+      "img": 8842
+    },
+    "domNodes": 907
+  },
+  {
+    "device": "movil",
+    "route": "/es",
+    "run": 3,
+    "status": 200,
+    "lcp": {
+      "ms": 2176,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 2176,
+    "CLS": 0,
+    "ttfb": 153,
+    "transfer": {
+      "js": 163692,
+      "img": 8842
+    },
+    "domNodes": 907
+  },
+  {
+    "device": "movil",
+    "route": "/es/projects/hogwarts-library",
+    "run": 1,
+    "status": 200,
+    "lcp": {
+      "ms": 1248,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 1248,
+    "CLS": 0.0012,
+    "ttfb": 153,
+    "transfer": {
+      "js": 159842,
+      "img": 0
+    },
+    "domNodes": 388
+  },
+  {
+    "device": "movil",
+    "route": "/es/projects/hogwarts-library",
+    "run": 2,
+    "status": 200,
+    "lcp": {
+      "ms": 1036,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 772,
+    "CLS": 0.0012,
+    "ttfb": 152,
+    "transfer": {
+      "js": 159842,
+      "img": 0
+    },
+    "domNodes": 388
+  },
+  {
+    "device": "movil",
+    "route": "/es/projects/hogwarts-library",
+    "run": 3,
+    "status": 200,
+    "lcp": {
+      "ms": 1440,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 808,
+    "CLS": 0.0012,
+    "ttfb": 152,
+    "transfer": {
+      "js": 159842,
+      "img": 0
+    },
+    "domNodes": 388
+  },
+  {
+    "device": "movil",
+    "route": "/es/projects/cityfix",
+    "run": 1,
+    "status": 200,
+    "lcp": {
+      "ms": 1616,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 1616,
+    "CLS": 0,
+    "ttfb": 153,
+    "transfer": {
+      "js": 159842,
+      "img": 0
+    },
+    "domNodes": 303
+  },
+  {
+    "device": "movil",
+    "route": "/es/projects/cityfix",
+    "run": 2,
+    "status": 200,
+    "lcp": {
+      "ms": 1564,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 780,
+    "CLS": 0.0237,
+    "ttfb": 153,
+    "transfer": {
+      "js": 159842,
+      "img": 0
+    },
+    "domNodes": 303
+  },
+  {
+    "device": "movil",
+    "route": "/es/projects/cityfix",
+    "run": 3,
+    "status": 200,
+    "lcp": {
+      "ms": 1784,
+      "node": "P",
+      "url": null
+    },
+    "FCP": 1784,
+    "CLS": 0,
+    "ttfb": 153,
+    "transfer": {
+      "js": 159842,
+      "img": 0
+    },
+    "domNodes": 303
+  }
+]

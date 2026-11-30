@@ -1,0 +1,3313 @@
+{
+  "matrix": [
+    {
+      "label": "escritorio",
+      "route": "/es",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "Mateo Beccan | Software Developer · Java & Spring Boot",
+      "h1": [
+        "Software Developer"
+      ],
+      "h2": [
+        "Sobre mí",
+        "Software en acción.",
+        "Stack tecnológico",
+        "Cómo desarrollo software",
+        "Formación académica",
+        "Certificaciones y cursos",
+        "¿Buscás un desarrollador para tu equipo?"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 5813,
+      "nav": false,
+      "sections": [
+        [
+          "home",
+          {
+            "width": 1440,
+            "height": 910,
+            "top": 75
+          }
+        ],
+        [
+          "about",
+          {
+            "width": 1440,
+            "height": 746,
+            "top": 985
+          }
+        ],
+        [
+          "projects",
+          {
+            "width": 1440,
+            "height": 1032,
+            "top": 1731
+          }
+        ],
+        [
+          "skills",
+          {
+            "width": 1440,
+            "height": 859,
+            "top": 2763
+          }
+        ],
+        [
+          "methodology",
+          {
+            "width": 1440,
+            "height": 495,
+            "top": 3622
+          }
+        ],
+        [
+          "education",
+          {
+            "width": 1440,
+            "height": 453,
+            "top": 4118
+          }
+        ],
+        [
+          "certifications",
+          {
+            "width": 1440,
+            "height": 420,
+            "top": 4571
+          }
+        ],
+        [
+          "contact",
+          {
+            "width": 1440,
+            "height": 734,
+            "top": 4991
+          }
+        ]
+      ],
+      "hero": {
+        ".hero-visual": {
+          "width": 495,
+          "height": 458,
+          "top": 250
+        },
+        ".hero-indicators": {
+          "width": 1200,
+          "height": 83,
+          "top": 816
+        },
+        ".hero-actions": {
+          "width": 619,
+          "height": 48,
+          "top": 676
+        },
+        ".hero h1": {
+          "width": 619,
+          "height": 225,
+          "top": 275
+        },
+        ".hero-stack": {
+          "width": 619,
+          "height": 26,
+          "top": 524
+        },
+        ".hero-bottom": {
+          "width": 619,
+          "height": 42,
+          "top": 740
+        },
+        ".showcase": {
+          "width": 1200,
+          "height": 654,
+          "top": 2016
+        }
+      },
+      "targets": [
+        [
+          "EN — English",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Explorar proyectos",
+          {
+            "width": 196,
+            "height": 48,
+            "top": 676
+          }
+        ],
+        [
+          "Descargar CV (Español)",
+          {
+            "width": 158,
+            "height": 48,
+            "top": 676
+          }
+        ],
+        [
+          "Contacto",
+          {
+            "width": 101,
+            "height": 48,
+            "top": 676
+          }
+        ],
+        [
+          "Mira que te lavo",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2513
+          }
+        ],
+        [
+          "Concesionaria",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2513
+          }
+        ],
+        [
+          "Hogwarts Library",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2513
+          }
+        ],
+        [
+          "CityFix",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2513
+          }
+        ],
+        [
+          "JobMatch AI",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2513
+          }
+        ],
+        [
+          "ConectaRos",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2513
+          }
+        ],
+        [
+          "Proyecto anterior",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 2624
+          }
+        ],
+        [
+          "Siguiente proyecto",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 2624
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "mailto:mateobeccan@gmail.com",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/en",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "dark",
+      "title": "Mateo Beccan | Software Developer · Java & Spring Boot",
+      "h1": [
+        "Software Developer"
+      ],
+      "h2": [
+        "About me",
+        "Software in action.",
+        "Technical stack",
+        "How I build software",
+        "Education",
+        "Certifications and courses",
+        "Looking for a software developer to join your team?"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 5842,
+      "nav": false,
+      "sections": [
+        [
+          "home",
+          {
+            "width": 1440,
+            "height": 910,
+            "top": 75
+          }
+        ],
+        [
+          "about",
+          {
+            "width": 1440,
+            "height": 720,
+            "top": 985
+          }
+        ],
+        [
+          "projects",
+          {
+            "width": 1440,
+            "height": 1080,
+            "top": 1705
+          }
+        ],
+        [
+          "skills",
+          {
+            "width": 1440,
+            "height": 859,
+            "top": 2785
+          }
+        ],
+        [
+          "methodology",
+          {
+            "width": 1440,
+            "height": 472,
+            "top": 3644
+          }
+        ],
+        [
+          "education",
+          {
+            "width": 1440,
+            "height": 484,
+            "top": 4117
+          }
+        ],
+        [
+          "certifications",
+          {
+            "width": 1440,
+            "height": 420,
+            "top": 4601
+          }
+        ],
+        [
+          "contact",
+          {
+            "width": 1440,
+            "height": 734,
+            "top": 5021
+          }
+        ]
+      ],
+      "hero": {
+        ".hero-visual": {
+          "width": 495,
+          "height": 458,
+          "top": 250
+        },
+        ".hero-indicators": {
+          "width": 1200,
+          "height": 83,
+          "top": 816
+        },
+        ".hero-actions": {
+          "width": 619,
+          "height": 48,
+          "top": 676
+        },
+        ".hero h1": {
+          "width": 619,
+          "height": 225,
+          "top": 275
+        },
+        ".hero-stack": {
+          "width": 619,
+          "height": 26,
+          "top": 524
+        },
+        ".hero-bottom": {
+          "width": 619,
+          "height": 42,
+          "top": 740
+        },
+        ".showcase": {
+          "width": 1200,
+          "height": 703,
+          "top": 1990
+        }
+      },
+      "targets": [
+        [
+          "ES — Español",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Explore projects",
+          {
+            "width": 178,
+            "height": 48,
+            "top": 676
+          }
+        ],
+        [
+          "Download CV (English)",
+          {
+            "width": 155,
+            "height": 48,
+            "top": 676
+          }
+        ],
+        [
+          "Contact",
+          {
+            "width": 93,
+            "height": 48,
+            "top": 676
+          }
+        ],
+        [
+          "Mira que te lavo",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "Car Dealership",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "Hogwarts Library",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "CityFix",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "JobMatch AI",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "ConectaRos",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "Previous project",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 2646
+          }
+        ],
+        [
+          "Next project",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 2646
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "mailto:mateobeccan@gmail.com",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/es/projects/mira-que-te-lavo",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "Mira que te lavo | Mateo Beccan",
+      "h1": [
+        "Mira que te lavo"
+      ],
+      "h2": [
+        "Contexto y problema",
+        "Solución",
+        "Funcionalidades principales",
+        "Capturas del proyecto",
+        "Desarrollo con GeneXus",
+        "Reglas de negocio",
+        "Tecnologías utilizadas",
+        "Aprendizajes"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 3524,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "EN — English",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Captura anterior",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2042
+          }
+        ],
+        [
+          "Captura siguiente",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2042
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/es/projects/concesionaria",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "Sistema de Gestión de Concesionaria | Mateo Beccan",
+      "h1": [
+        "Sistema de Gestión de Concesionaria"
+      ],
+      "h2": [
+        "Contexto y problema",
+        "Solución",
+        "Mi rol",
+        "Arquitectura técnica",
+        "Flujo de trabajo",
+        "Funcionalidades principales",
+        "Capturas del proyecto",
+        "Modelo de datos",
+        "Reglas de negocio",
+        "Decisiones técnicas",
+        "Calidad de software",
+        "Aprendizajes"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 3917,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "EN — English",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Captura anterior",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2569
+          }
+        ],
+        [
+          "Captura siguiente",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2569
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/es/projects/hogwarts-library",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "Hogwarts Library | Mateo Beccan",
+      "h1": [
+        "Hogwarts Library"
+      ],
+      "h2": [
+        "Contexto y problema",
+        "Solución",
+        "Mi rol",
+        "Arquitectura técnica",
+        "Flujo de trabajo",
+        "Funcionalidades principales",
+        "Capturas del proyecto",
+        "Modelo de datos",
+        "Reglas de negocio",
+        "Decisiones técnicas",
+        "Seguridad",
+        "Calidad de software",
+        "Aprendizajes"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 4003,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "EN — English",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Captura anterior",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2523
+          }
+        ],
+        [
+          "Captura siguiente",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2523
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/es/projects/cityfix",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "CityFix | Mateo Beccan",
+      "h1": [
+        "CityFix"
+      ],
+      "h2": [
+        "Contexto y problema",
+        "Solución",
+        "Mi rol",
+        "Arquitectura técnica",
+        "Flujo de trabajo",
+        "Funcionalidades principales",
+        "Reglas de negocio",
+        "Decisiones técnicas",
+        "Seguridad"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 2071,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "EN — English",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/es/projects/jobmatch-ai",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "JobMatch AI | Mateo Beccan",
+      "h1": [
+        "JobMatch AI"
+      ],
+      "h2": [
+        "Contexto y problema",
+        "Solución",
+        "Mi rol",
+        "Arquitectura técnica",
+        "Flujo de trabajo",
+        "Funcionalidades principales",
+        "Capturas del proyecto",
+        "Decisiones técnicas",
+        "Calidad de software"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 2916,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "EN — English",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Captura anterior",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2306
+          }
+        ],
+        [
+          "Captura siguiente",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2306
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/es/projects/conectaros",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "ConectaRos | Mateo Beccan",
+      "h1": [
+        "ConectaRos"
+      ],
+      "h2": [
+        "Contexto y problema",
+        "Solución",
+        "Mi rol",
+        "Arquitectura técnica",
+        "Funcionalidades principales",
+        "Decisiones técnicas",
+        "Aprendizajes"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 1858,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "EN — English",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/en/projects/mira-que-te-lavo",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "dark",
+      "title": "Mira que te lavo | Mateo Beccan",
+      "h1": [
+        "Mira que te lavo"
+      ],
+      "h2": [
+        "Context and problem",
+        "Solution",
+        "Key features",
+        "Project screenshots",
+        "Building with GeneXus",
+        "Business rules",
+        "Technologies used",
+        "Lessons learned"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 3471,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "ES — Español",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Previous screenshot",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2016
+          }
+        ],
+        [
+          "Next screenshot",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2016
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/en/projects/concesionaria",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "dark",
+      "title": "Car Dealership Management System | Mateo Beccan",
+      "h1": [
+        "Car Dealership Management System"
+      ],
+      "h2": [
+        "Context and problem",
+        "Solution",
+        "My role",
+        "Technical architecture",
+        "Workflow",
+        "Key features",
+        "Project screenshots",
+        "Data model",
+        "Business rules",
+        "Technical decisions",
+        "Software quality",
+        "Lessons learned"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 3887,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "ES — Español",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Previous screenshot",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2512
+          }
+        ],
+        [
+          "Next screenshot",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2512
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/en/projects/hogwarts-library",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "dark",
+      "title": "Hogwarts Library | Mateo Beccan",
+      "h1": [
+        "Hogwarts Library"
+      ],
+      "h2": [
+        "Context and problem",
+        "Solution",
+        "My role",
+        "Technical architecture",
+        "Workflow",
+        "Key features",
+        "Project screenshots",
+        "Data model",
+        "Business rules",
+        "Technical decisions",
+        "Security",
+        "Software quality",
+        "Lessons learned"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 3999,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "ES — Español",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Previous screenshot",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2519
+          }
+        ],
+        [
+          "Next screenshot",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2519
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/en/projects/cityfix",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "dark",
+      "title": "CityFix | Mateo Beccan",
+      "h1": [
+        "CityFix"
+      ],
+      "h2": [
+        "Context and problem",
+        "Solution",
+        "My role",
+        "Technical architecture",
+        "Workflow",
+        "Key features",
+        "Business rules",
+        "Technical decisions",
+        "Security"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 2044,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "ES — Español",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/en/projects/jobmatch-ai",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "dark",
+      "title": "JobMatch AI | Mateo Beccan",
+      "h1": [
+        "JobMatch AI"
+      ],
+      "h2": [
+        "Context and problem",
+        "Solution",
+        "My role",
+        "Technical architecture",
+        "Workflow",
+        "Key features",
+        "Project screenshots",
+        "Technical decisions",
+        "Software quality"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 2942,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "ES — Español",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Previous screenshot",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2332
+          }
+        ],
+        [
+          "Next screenshot",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 2332
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/en/projects/conectaros",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "dark",
+      "title": "ConectaRos | Mateo Beccan",
+      "h1": [
+        "ConectaRos"
+      ],
+      "h2": [
+        "Context and problem",
+        "Solution",
+        "My role",
+        "Technical architecture",
+        "Key features",
+        "Technical decisions",
+        "Lessons learned"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 1828,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "ES — Español",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/es/ruta-audit-inexistente",
+      "status": 404,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "title": "Página no encontrada",
+      "h1": [
+        "Página no encontrada"
+      ],
+      "h2": [],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 900,
+      "nav": false,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "EN — English",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "escritorio",
+      "route": "/en",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "light",
+      "title": "Mateo Beccan | Software Developer · Java & Spring Boot",
+      "h1": [
+        "Software Developer"
+      ],
+      "h2": [
+        "About me",
+        "Software in action.",
+        "Technical stack",
+        "How I build software",
+        "Education",
+        "Certifications and courses",
+        "Looking for a software developer to join your team?"
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 5842,
+      "nav": false,
+      "sections": [
+        [
+          "home",
+          {
+            "width": 1440,
+            "height": 910,
+            "top": 75
+          }
+        ],
+        [
+          "about",
+          {
+            "width": 1440,
+            "height": 720,
+            "top": 985
+          }
+        ],
+        [
+          "projects",
+          {
+            "width": 1440,
+            "height": 1080,
+            "top": 1705
+          }
+        ],
+        [
+          "skills",
+          {
+            "width": 1440,
+            "height": 859,
+            "top": 2785
+          }
+        ],
+        [
+          "methodology",
+          {
+            "width": 1440,
+            "height": 472,
+            "top": 3644
+          }
+        ],
+        [
+          "education",
+          {
+            "width": 1440,
+            "height": 484,
+            "top": 4117
+          }
+        ],
+        [
+          "certifications",
+          {
+            "width": 1440,
+            "height": 420,
+            "top": 4601
+          }
+        ],
+        [
+          "contact",
+          {
+            "width": 1440,
+            "height": 734,
+            "top": 5021
+          }
+        ]
+      ],
+      "hero": {
+        ".hero-visual": {
+          "width": 495,
+          "height": 458,
+          "top": 250
+        },
+        ".hero-indicators": {
+          "width": 1200,
+          "height": 83,
+          "top": 816
+        },
+        ".hero-actions": {
+          "width": 619,
+          "height": 48,
+          "top": 676
+        },
+        ".hero h1": {
+          "width": 619,
+          "height": 225,
+          "top": 275
+        },
+        ".hero-stack": {
+          "width": 619,
+          "height": 26,
+          "top": 524
+        },
+        ".hero-bottom": {
+          "width": 619,
+          "height": 42,
+          "top": 740
+        },
+        ".showcase": {
+          "width": 1200,
+          "height": 703,
+          "top": 1990
+        }
+      },
+      "targets": [
+        [
+          "ES — Español",
+          {
+            "width": 32,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 15
+          }
+        ],
+        [
+          "Explore projects",
+          {
+            "width": 178,
+            "height": 48,
+            "top": 676
+          }
+        ],
+        [
+          "Download CV (English)",
+          {
+            "width": 155,
+            "height": 48,
+            "top": 676
+          }
+        ],
+        [
+          "Contact",
+          {
+            "width": 93,
+            "height": 48,
+            "top": 676
+          }
+        ],
+        [
+          "Mira que te lavo",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "Car Dealership",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "Hogwarts Library",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "CityFix",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "JobMatch AI",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "ConectaRos",
+          {
+            "width": 193,
+            "height": 103,
+            "top": 2535
+          }
+        ],
+        [
+          "Previous project",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 2646
+          }
+        ],
+        [
+          "Next project",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 2646
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "mailto:mateobeccan@gmail.com",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "tablet",
+      "route": "/es",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "Mateo Beccan | Software Developer · Java & Spring Boot",
+      "h1": [
+        "Software Developer"
+      ],
+      "h2": [
+        "Sobre mí",
+        "Software en acción.",
+        "Stack tecnológico",
+        "Cómo desarrollo software",
+        "Formación académica",
+        "Certificaciones y cursos",
+        "¿Buscás un desarrollador para tu equipo?"
+      ],
+      "width": 768,
+      "scrollWidth": 768,
+      "scrollHeight": 6022,
+      "nav": true,
+      "sections": [
+        [
+          "home",
+          {
+            "width": 768,
+            "height": 804,
+            "top": 65
+          }
+        ],
+        [
+          "about",
+          {
+            "width": 768,
+            "height": 797,
+            "top": 869
+          }
+        ],
+        [
+          "projects",
+          {
+            "width": 768,
+            "height": 1276,
+            "top": 1666
+          }
+        ],
+        [
+          "skills",
+          {
+            "width": 768,
+            "height": 875,
+            "top": 2942
+          }
+        ],
+        [
+          "methodology",
+          {
+            "width": 768,
+            "height": 467,
+            "top": 3817
+          }
+        ],
+        [
+          "education",
+          {
+            "width": 768,
+            "height": 487,
+            "top": 4284
+          }
+        ],
+        [
+          "certifications",
+          {
+            "width": 768,
+            "height": 391,
+            "top": 4771
+          }
+        ],
+        [
+          "contact",
+          {
+            "width": 768,
+            "height": 771,
+            "top": 5163
+          }
+        ]
+      ],
+      "hero": {
+        ".hero-visual": {
+          "width": 303,
+          "height": 331,
+          "top": 252
+        },
+        ".hero-indicators": {
+          "width": 707,
+          "height": 72,
+          "top": 749
+        },
+        ".hero-actions": {
+          "width": 357,
+          "height": 106,
+          "top": 524
+        },
+        ".hero h1": {
+          "width": 357,
+          "height": 123,
+          "top": 214
+        },
+        ".hero-stack": {
+          "width": 357,
+          "height": 21,
+          "top": 361
+        },
+        ".hero-bottom": {
+          "width": 357,
+          "height": 68,
+          "top": 646
+        },
+        ".showcase": {
+          "width": 707,
+          "height": 1006,
+          "top": 1880
+        }
+      },
+      "targets": [
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Abrir menú",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Explorar proyectos",
+          {
+            "width": 196,
+            "height": 48,
+            "top": 524
+          }
+        ],
+        [
+          "Descargar CV (Español)",
+          {
+            "width": 158,
+            "height": 48,
+            "top": 582
+          }
+        ],
+        [
+          "Contacto",
+          {
+            "width": 101,
+            "height": 48,
+            "top": 582
+          }
+        ],
+        [
+          "Mira que te lavo",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2732
+          }
+        ],
+        [
+          "Concesionaria",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2732
+          }
+        ],
+        [
+          "Hogwarts Library",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2732
+          }
+        ],
+        [
+          "CityFix",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2732
+          }
+        ],
+        [
+          "JobMatch AI",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2732
+          }
+        ],
+        [
+          "ConectaRos",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2732
+          }
+        ],
+        [
+          "Proyecto anterior",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 2839
+          }
+        ],
+        [
+          "Siguiente proyecto",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 2839
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "mailto:mateobeccan@gmail.com",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf"
+      ]
+    },
+    {
+      "label": "tablet",
+      "route": "/en",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "dark",
+      "title": "Mateo Beccan | Software Developer · Java & Spring Boot",
+      "h1": [
+        "Software Developer"
+      ],
+      "h2": [
+        "About me",
+        "Software in action.",
+        "Technical stack",
+        "How I build software",
+        "Education",
+        "Certifications and courses",
+        "Looking for a software developer to join your team?"
+      ],
+      "width": 768,
+      "scrollWidth": 768,
+      "scrollHeight": 5981,
+      "nav": true,
+      "sections": [
+        [
+          "home",
+          {
+            "width": 768,
+            "height": 804,
+            "top": 65
+          }
+        ],
+        [
+          "about",
+          {
+            "width": 768,
+            "height": 797,
+            "top": 869
+          }
+        ],
+        [
+          "projects",
+          {
+            "width": 768,
+            "height": 1280,
+            "top": 1666
+          }
+        ],
+        [
+          "skills",
+          {
+            "width": 768,
+            "height": 875,
+            "top": 2945
+          }
+        ],
+        [
+          "methodology",
+          {
+            "width": 768,
+            "height": 440,
+            "top": 3821
+          }
+        ],
+        [
+          "education",
+          {
+            "width": 768,
+            "height": 452,
+            "top": 4261
+          }
+        ],
+        [
+          "certifications",
+          {
+            "width": 768,
+            "height": 409,
+            "top": 4713
+          }
+        ],
+        [
+          "contact",
+          {
+            "width": 768,
+            "height": 771,
+            "top": 5122
+          }
+        ]
+      ],
+      "hero": {
+        ".hero-visual": {
+          "width": 303,
+          "height": 331,
+          "top": 252
+        },
+        ".hero-indicators": {
+          "width": 707,
+          "height": 72,
+          "top": 749
+        },
+        ".hero-actions": {
+          "width": 357,
+          "height": 106,
+          "top": 524
+        },
+        ".hero h1": {
+          "width": 357,
+          "height": 123,
+          "top": 214
+        },
+        ".hero-stack": {
+          "width": 357,
+          "height": 21,
+          "top": 361
+        },
+        ".hero-bottom": {
+          "width": 357,
+          "height": 68,
+          "top": 646
+        },
+        ".showcase": {
+          "width": 707,
+          "height": 1010,
+          "top": 1880
+        }
+      },
+      "targets": [
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Open menu",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Explore projects",
+          {
+            "width": 178,
+            "height": 48,
+            "top": 524
+          }
+        ],
+        [
+          "Download CV (English)",
+          {
+            "width": 155,
+            "height": 48,
+            "top": 524
+          }
+        ],
+        [
+          "Contact",
+          {
+            "width": 93,
+            "height": 48,
+            "top": 582
+          }
+        ],
+        [
+          "Mira que te lavo",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2736
+          }
+        ],
+        [
+          "Car Dealership",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2736
+          }
+        ],
+        [
+          "Hogwarts Library",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2736
+          }
+        ],
+        [
+          "CityFix",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2736
+          }
+        ],
+        [
+          "JobMatch AI",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2736
+          }
+        ],
+        [
+          "ConectaRos",
+          {
+            "width": 111,
+            "height": 99,
+            "top": 2736
+          }
+        ],
+        [
+          "Previous project",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 2842
+          }
+        ],
+        [
+          "Next project",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 2842
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "mailto:mateobeccan@gmail.com",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "movil",
+      "route": "/es",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "Mateo Beccan | Software Developer · Java & Spring Boot",
+      "h1": [
+        "Software Developer"
+      ],
+      "h2": [
+        "Sobre mí",
+        "Software en acción.",
+        "Stack tecnológico",
+        "Cómo desarrollo software",
+        "Formación académica",
+        "Certificaciones y cursos",
+        "¿Buscás un desarrollador para tu equipo?"
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 8369,
+      "nav": true,
+      "sections": [
+        [
+          "home",
+          {
+            "width": 390,
+            "height": 1120,
+            "top": 65
+          }
+        ],
+        [
+          "about",
+          {
+            "width": 390,
+            "height": 1360,
+            "top": 1185
+          }
+        ],
+        [
+          "projects",
+          {
+            "width": 390,
+            "height": 1270,
+            "top": 2545
+          }
+        ],
+        [
+          "skills",
+          {
+            "width": 390,
+            "height": 1385,
+            "top": 3814
+          }
+        ],
+        [
+          "methodology",
+          {
+            "width": 390,
+            "height": 756,
+            "top": 5199
+          }
+        ],
+        [
+          "education",
+          {
+            "width": 390,
+            "height": 529,
+            "top": 5955
+          }
+        ],
+        [
+          "certifications",
+          {
+            "width": 390,
+            "height": 724,
+            "top": 6484
+          }
+        ],
+        [
+          "contact",
+          {
+            "width": 390,
+            "height": 1023,
+            "top": 7208
+          }
+        ]
+      ],
+      "hero": {
+        ".hero-visual": {
+          "width": 354,
+          "height": 331,
+          "top": 800
+        },
+        ".hero-indicators": {
+          "width": 354,
+          "height": 83,
+          "top": 689
+        },
+        ".hero-actions": {
+          "width": 354,
+          "height": 104,
+          "top": 473
+        },
+        ".hero h1": {
+          "width": 354,
+          "height": 102,
+          "top": 190
+        },
+        ".hero-stack": {
+          "width": 354,
+          "height": 21,
+          "top": 309
+        },
+        ".hero-bottom": {
+          "width": 354,
+          "height": 68,
+          "top": 593
+        },
+        ".showcase": {
+          "width": 354,
+          "height": 976,
+          "top": 2782
+        }
+      },
+      "targets": [
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Abrir menú",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Explorar proyectos",
+          {
+            "width": 186,
+            "height": 48,
+            "top": 473
+          }
+        ],
+        [
+          "Descargar CV (Español)",
+          {
+            "width": 148,
+            "height": 48,
+            "top": 473
+          }
+        ],
+        [
+          "Contacto",
+          {
+            "width": 91,
+            "height": 48,
+            "top": 529
+          }
+        ],
+        [
+          "Mira que te lavo",
+          {
+            "width": 114,
+            "height": 99,
+            "top": 3516
+          }
+        ],
+        [
+          "Concesionaria",
+          {
+            "width": 114,
+            "height": 99,
+            "top": 3516
+          }
+        ],
+        [
+          "Hogwarts Library",
+          {
+            "width": 114,
+            "height": 99,
+            "top": 3516
+          }
+        ],
+        [
+          "CityFix",
+          {
+            "width": 114,
+            "height": 82,
+            "top": 3621
+          }
+        ],
+        [
+          "JobMatch AI",
+          {
+            "width": 114,
+            "height": 82,
+            "top": 3621
+          }
+        ],
+        [
+          "ConectaRos",
+          {
+            "width": 114,
+            "height": 82,
+            "top": 3621
+          }
+        ],
+        [
+          "Proyecto anterior",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 3711
+          }
+        ],
+        [
+          "Siguiente proyecto",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 3711
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "mailto:mateobeccan@gmail.com",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf"
+      ]
+    },
+    {
+      "label": "movil",
+      "route": "/en",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "dark",
+      "title": "Mateo Beccan | Software Developer · Java & Spring Boot",
+      "h1": [
+        "Software Developer"
+      ],
+      "h2": [
+        "About me",
+        "Software in action.",
+        "Technical stack",
+        "How I build software",
+        "Education",
+        "Certifications and courses",
+        "Looking for a software developer to join your team?"
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 8356,
+      "nav": true,
+      "sections": [
+        [
+          "home",
+          {
+            "width": 390,
+            "height": 1120,
+            "top": 65
+          }
+        ],
+        [
+          "about",
+          {
+            "width": 390,
+            "height": 1360,
+            "top": 1185
+          }
+        ],
+        [
+          "projects",
+          {
+            "width": 390,
+            "height": 1241,
+            "top": 2545
+          }
+        ],
+        [
+          "skills",
+          {
+            "width": 390,
+            "height": 1385,
+            "top": 3785
+          }
+        ],
+        [
+          "methodology",
+          {
+            "width": 390,
+            "height": 696,
+            "top": 5171
+          }
+        ],
+        [
+          "education",
+          {
+            "width": 390,
+            "height": 494,
+            "top": 5866
+          }
+        ],
+        [
+          "certifications",
+          {
+            "width": 390,
+            "height": 724,
+            "top": 6360
+          }
+        ],
+        [
+          "contact",
+          {
+            "width": 390,
+            "height": 1133,
+            "top": 7085
+          }
+        ]
+      ],
+      "hero": {
+        ".hero-visual": {
+          "width": 354,
+          "height": 331,
+          "top": 800
+        },
+        ".hero-indicators": {
+          "width": 354,
+          "height": 83,
+          "top": 689
+        },
+        ".hero-actions": {
+          "width": 354,
+          "height": 104,
+          "top": 473
+        },
+        ".hero h1": {
+          "width": 354,
+          "height": 102,
+          "top": 190
+        },
+        ".hero-stack": {
+          "width": 354,
+          "height": 21,
+          "top": 309
+        },
+        ".hero-bottom": {
+          "width": 354,
+          "height": 68,
+          "top": 593
+        },
+        ".showcase": {
+          "width": 354,
+          "height": 974,
+          "top": 2756
+        }
+      },
+      "targets": [
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Open menu",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Explore projects",
+          {
+            "width": 168,
+            "height": 48,
+            "top": 473
+          }
+        ],
+        [
+          "Download CV (English)",
+          {
+            "width": 145,
+            "height": 48,
+            "top": 473
+          }
+        ],
+        [
+          "Contact",
+          {
+            "width": 83,
+            "height": 48,
+            "top": 529
+          }
+        ],
+        [
+          "Mira que te lavo",
+          {
+            "width": 114,
+            "height": 99,
+            "top": 3488
+          }
+        ],
+        [
+          "Car Dealership",
+          {
+            "width": 114,
+            "height": 99,
+            "top": 3488
+          }
+        ],
+        [
+          "Hogwarts Library",
+          {
+            "width": 114,
+            "height": 99,
+            "top": 3488
+          }
+        ],
+        [
+          "CityFix",
+          {
+            "width": 114,
+            "height": 82,
+            "top": 3592
+          }
+        ],
+        [
+          "JobMatch AI",
+          {
+            "width": 114,
+            "height": 82,
+            "top": 3592
+          }
+        ],
+        [
+          "ConectaRos",
+          {
+            "width": 114,
+            "height": 82,
+            "top": 3592
+          }
+        ],
+        [
+          "Previous project",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 3682
+          }
+        ],
+        [
+          "Next project",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 3682
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "mailto:mateobeccan@gmail.com",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    },
+    {
+      "label": "movil",
+      "route": "/es/projects/hogwarts-library",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "Hogwarts Library | Mateo Beccan",
+      "h1": [
+        "Hogwarts Library"
+      ],
+      "h2": [
+        "Contexto y problema",
+        "Solución",
+        "Mi rol",
+        "Arquitectura técnica",
+        "Flujo de trabajo",
+        "Funcionalidades principales",
+        "Capturas del proyecto",
+        "Modelo de datos",
+        "Reglas de negocio",
+        "Decisiones técnicas",
+        "Seguridad",
+        "Calidad de software",
+        "Aprendizajes"
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 5149,
+      "nav": true,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Abrir menú",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Captura anterior",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 3118
+          }
+        ],
+        [
+          "Captura siguiente",
+          {
+            "width": 42,
+            "height": 42,
+            "top": 3118
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": []
+    },
+    {
+      "label": "movil",
+      "route": "/es/projects/cityfix",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "CityFix | Mateo Beccan",
+      "h1": [
+        "CityFix"
+      ],
+      "h2": [
+        "Contexto y problema",
+        "Solución",
+        "Mi rol",
+        "Arquitectura técnica",
+        "Flujo de trabajo",
+        "Funcionalidades principales",
+        "Reglas de negocio",
+        "Decisiones técnicas",
+        "Seguridad"
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 2875,
+      "nav": true,
+      "sections": [],
+      "hero": {
+        ".hero-visual": null,
+        ".hero-indicators": null,
+        ".hero-actions": null,
+        ".hero h1": null,
+        ".hero-stack": null,
+        ".hero-bottom": null,
+        ".showcase": null
+      },
+      "targets": [
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Abrir menú",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": []
+    },
+    {
+      "label": "estrecho",
+      "route": "/es",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "es-AR",
+      "theme": "dark",
+      "title": "Mateo Beccan | Software Developer · Java & Spring Boot",
+      "h1": [
+        "Software Developer"
+      ],
+      "h2": [
+        "Sobre mí",
+        "Software en acción.",
+        "Stack tecnológico",
+        "Cómo desarrollo software",
+        "Formación académica",
+        "Certificaciones y cursos",
+        "¿Buscás un desarrollador para tu equipo?"
+      ],
+      "width": 320,
+      "scrollWidth": 320,
+      "scrollHeight": 9204,
+      "nav": true,
+      "sections": [
+        [
+          "home",
+          {
+            "width": 320,
+            "height": 1184,
+            "top": 65
+          }
+        ],
+        [
+          "about",
+          {
+            "width": 320,
+            "height": 1465,
+            "top": 1249
+          }
+        ],
+        [
+          "projects",
+          {
+            "width": 320,
+            "height": 1365,
+            "top": 2714
+          }
+        ],
+        [
+          "skills",
+          {
+            "width": 320,
+            "height": 1500,
+            "top": 4079
+          }
+        ],
+        [
+          "methodology",
+          {
+            "width": 320,
+            "height": 824,
+            "top": 5579
+          }
+        ],
+        [
+          "education",
+          {
+            "width": 320,
+            "height": 629,
+            "top": 6403
+          }
+        ],
+        [
+          "certifications",
+          {
+            "width": 320,
+            "height": 775,
+            "top": 7032
+          }
+        ],
+        [
+          "contact",
+          {
+            "width": 320,
+            "height": 1259,
+            "top": 7807
+          }
+        ]
+      ],
+      "hero": {
+        ".hero-visual": {
+          "width": 284,
+          "height": 331,
+          "top": 865
+        },
+        ".hero-indicators": {
+          "width": 284,
+          "height": 83,
+          "top": 754
+        },
+        ".hero-actions": {
+          "width": 284,
+          "height": 104,
+          "top": 538
+        },
+        ".hero h1": {
+          "width": 284,
+          "height": 102,
+          "top": 207
+        },
+        ".hero-stack": {
+          "width": 284,
+          "height": 42,
+          "top": 327
+        },
+        ".hero-bottom": {
+          "width": 284,
+          "height": 68,
+          "top": 658
+        },
+        ".showcase": {
+          "width": 284,
+          "height": 1034,
+          "top": 2989
+        }
+      },
+      "targets": [
+        [
+          "Activar tema claroActivar tema oscuro",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Abrir menú",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Explorar proyectos",
+          {
+            "width": 186,
+            "height": 48,
+            "top": 538
+          }
+        ],
+        [
+          "Descargar CV (Español)",
+          {
+            "width": 148,
+            "height": 48,
+            "top": 594
+          }
+        ],
+        [
+          "Contacto",
+          {
+            "width": 91,
+            "height": 48,
+            "top": 594
+          }
+        ],
+        [
+          "Mira que te lavo",
+          {
+            "width": 91,
+            "height": 99,
+            "top": 3758
+          }
+        ],
+        [
+          "Concesionaria",
+          {
+            "width": 91,
+            "height": 99,
+            "top": 3758
+          }
+        ],
+        [
+          "Hogwarts Library",
+          {
+            "width": 91,
+            "height": 99,
+            "top": 3758
+          }
+        ],
+        [
+          "CityFix",
+          {
+            "width": 91,
+            "height": 82,
+            "top": 3862
+          }
+        ],
+        [
+          "JobMatch AI",
+          {
+            "width": 91,
+            "height": 82,
+            "top": 3862
+          }
+        ],
+        [
+          "ConectaRos",
+          {
+            "width": 91,
+            "height": 82,
+            "top": 3862
+          }
+        ],
+        [
+          "Proyecto anterior",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 3953
+          }
+        ],
+        [
+          "Siguiente proyecto",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 3953
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "mailto:mateobeccan@gmail.com",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf"
+      ]
+    },
+    {
+      "label": "estrecho",
+      "route": "/en",
+      "status": 200,
+      "errors": [],
+      "fail": [],
+      "lang": "en",
+      "theme": "dark",
+      "title": "Mateo Beccan | Software Developer · Java & Spring Boot",
+      "h1": [
+        "Software Developer"
+      ],
+      "h2": [
+        "About me",
+        "Software in action.",
+        "Technical stack",
+        "How I build software",
+        "Education",
+        "Certifications and courses",
+        "Looking for a software developer to join your team?"
+      ],
+      "width": 320,
+      "scrollWidth": 320,
+      "scrollHeight": 9004,
+      "nav": true,
+      "sections": [
+        [
+          "home",
+          {
+            "width": 320,
+            "height": 1167,
+            "top": 65
+          }
+        ],
+        [
+          "about",
+          {
+            "width": 320,
+            "height": 1433,
+            "top": 1232
+          }
+        ],
+        [
+          "projects",
+          {
+            "width": 320,
+            "height": 1311,
+            "top": 2665
+          }
+        ],
+        [
+          "skills",
+          {
+            "width": 320,
+            "height": 1443,
+            "top": 3976
+          }
+        ],
+        [
+          "methodology",
+          {
+            "width": 320,
+            "height": 802,
+            "top": 5419
+          }
+        ],
+        [
+          "education",
+          {
+            "width": 320,
+            "height": 591,
+            "top": 6220
+          }
+        ],
+        [
+          "certifications",
+          {
+            "width": 320,
+            "height": 775,
+            "top": 6812
+          }
+        ],
+        [
+          "contact",
+          {
+            "width": 320,
+            "height": 1279,
+            "top": 7587
+          }
+        ]
+      ],
+      "hero": {
+        ".hero-visual": {
+          "width": 284,
+          "height": 331,
+          "top": 848
+        },
+        ".hero-indicators": {
+          "width": 284,
+          "height": 83,
+          "top": 737
+        },
+        ".hero-actions": {
+          "width": 284,
+          "height": 104,
+          "top": 520
+        },
+        ".hero h1": {
+          "width": 284,
+          "height": 102,
+          "top": 190
+        },
+        ".hero-stack": {
+          "width": 284,
+          "height": 42,
+          "top": 309
+        },
+        ".hero-bottom": {
+          "width": 284,
+          "height": 68,
+          "top": 640
+        },
+        ".showcase": {
+          "width": 284,
+          "height": 1018,
+          "top": 2902
+        }
+      },
+      "targets": [
+        [
+          "Switch to light themeSwitch to dark theme",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Open menu",
+          {
+            "width": 44,
+            "height": 44,
+            "top": 10
+          }
+        ],
+        [
+          "Explore projects",
+          {
+            "width": 168,
+            "height": 48,
+            "top": 520
+          }
+        ],
+        [
+          "Download CV (English)",
+          {
+            "width": 145,
+            "height": 48,
+            "top": 576
+          }
+        ],
+        [
+          "Contact",
+          {
+            "width": 83,
+            "height": 48,
+            "top": 576
+          }
+        ],
+        [
+          "Mira que te lavo",
+          {
+            "width": 91,
+            "height": 99,
+            "top": 3678
+          }
+        ],
+        [
+          "Car Dealership",
+          {
+            "width": 91,
+            "height": 99,
+            "top": 3678
+          }
+        ],
+        [
+          "Hogwarts Library",
+          {
+            "width": 91,
+            "height": 99,
+            "top": 3678
+          }
+        ],
+        [
+          "CityFix",
+          {
+            "width": 91,
+            "height": 82,
+            "top": 3783
+          }
+        ],
+        [
+          "JobMatch AI",
+          {
+            "width": 91,
+            "height": 82,
+            "top": 3783
+          }
+        ],
+        [
+          "ConectaRos",
+          {
+            "width": 91,
+            "height": 82,
+            "top": 3783
+          }
+        ],
+        [
+          "Previous project",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 3873
+          }
+        ],
+        [
+          "Next project",
+          {
+            "width": 46,
+            "height": 46,
+            "top": 3873
+          }
+        ]
+      ],
+      "badImages": [],
+      "links": [
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "mailto:mateobeccan@gmail.com",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_EN.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf",
+        "/cv/Mateo_Beccan_CV_ES.pdf"
+      ]
+    }
+  ],
+  "flows": {
+    "persistTheme": "light",
+    "localeWithHash": {
+      "start": "http://127.0.0.1:3189/es#projects",
+      "end": "http://127.0.0.1:3189/en#projects"
+    },
+    "rootLocaleCookie": "http://127.0.0.1:3189/en",
+    "firstTab": "skip-link",
+    "skipTarget": "main-content",
+    "indexInitiallyOpen": false,
+    "caseIndex": 6,
+    "carouselKeyboard": "concesionaria",
+    "resumeDownloaded": "Mateo_Beccan_CV_ES.pdf",
+    "galleryKeyboard": "Captura 2 / 6",
+    "galleryRestoresFocus": true,
+    "mobileMenuOpen": "true",
+    "mobileMenuEscape": [
+      "false",
+      true
+    ],
+    "swipe": {
+      "y": 422.1328125,
+      "before": "mira-que-te-lavo",
+      "after": "concesionaria",
+      "elementAtY": "showcase-stage"
+    }
+  },
+  "http": {
+    "/robots.txt": [
+      200,
+      "text/plain",
+      null
+    ],
+    "/sitemap.xml": [
+      200,
+      "application/xml",
+      null
+    ],
+    "/social-card.png": [
+      200,
+      "image/png",
+      null
+    ],
+    "/cv/Mateo_Beccan_CV_ES.pdf": [
+      200,
+      "application/pdf",
+      null
+    ],
+    "/cv/Mateo_Beccan_CV_EN.pdf": [
+      200,
+      "application/pdf",
+      null
+    ],
+    "/projects/sistema-lavanderia": [
+      308,
+      null,
+      "/es/projects/mira-que-te-lavo"
+    ],
+    "/projects/cityfix": [
+      308,
+      null,
+      "/es/projects/cityfix"
+    ],
+    "/en/projects/no-existe": [
+      404,
+      "text/html; charset=utf-8",
+      null
+    ]
+  }
+}
