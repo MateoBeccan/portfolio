@@ -24,7 +24,7 @@ const es = {
       ["Ingeniería de software", "Diseño de soluciones, pruebas automatizadas, documentación técnica y control de versiones."],
     ],
   },
-  projects: { label: "Proyectos seleccionados", title: "Software en acción.", description: "Casos de estudio con decisiones de arquitectura, reglas de negocio y funcionalidades implementadas.", feature: "Proyecto principal", previous: "Proyecto anterior", select: "Seleccionar proyecto", caseLinks: "Casos de estudio" },
+  projects: { label: "Proyectos seleccionados", title: "Software en acción.", description: "Casos de estudio con decisiones de arquitectura, reglas de negocio y funcionalidades implementadas.", feature: "Proyecto principal", previous: "Proyecto anterior", select: "Seleccionar proyecto" },
   stack: {
     title: "Stack tecnológico",
     primary: "Especialización principal",
@@ -91,8 +91,8 @@ const es = {
     download: "Descargar PDF",
     newTab: "se abre en una pestaña nueva",
   },
-  caseStudy: { problem: "Contexto y problema", solution: "Solución", role: "Mi rol", architecture: "Arquitectura técnica", flow: "Flujo de trabajo", features: "Funcionalidades principales", dataModel: "Modelo de datos", rules: "Reglas de negocio", decisions: "Decisiones técnicas", security: "Seguridad", testing: "Calidad de software", lessons: "Aprendizajes", stages: { implemented: "Implementado", development: "En desarrollo", design: "Diseño funcional" }, categories: { laundry: "Software de gestión empresarial", urban: "Gestión de reclamos urbanos", dealership: "Gestión comercial automotriz", career: "Compatibilidad laboral con IA", community: "Innovación ciudadana", library: "Gestión bibliotecaria" }, statuses: { development: "En desarrollo", prototype: "Prototipo", academic: "Diseño académico", functional: "Versión funcional", released: "Versión publicada" }, types: { academic: "Proyecto académico", personal: "Proyecto personal", collaborative: "Proyecto colaborativo", hackathon: "Hackathon" } },
-  engineeringStudy: { analysis: "Análisis y diseño", modules: "Solución y funcionalidades", implementation: "Implementación técnica", stack: "Stack tecnológico", rules: "Lógica y reglas de negocio", results: "Resultados y aprendizajes" },
+  caseStudy: { problem: "Contexto y problema", solution: "Solución", role: "Mi rol", architecture: "Arquitectura técnica", flow: "Flujo de trabajo", features: "Funcionalidades principales", dataModel: "Modelo de datos", rules: "Reglas de negocio", decisions: "Decisiones técnicas", evidence: "Evidencia técnica", security: "Seguridad", testing: "Calidad de software", lessons: "Aprendizajes", stages: { implemented: "Implementado", development: "En desarrollo", design: "Diseño funcional" }, categories: { laundry: "Software de gestión empresarial", urban: "Gestión de reclamos urbanos", dealership: "Gestión comercial automotriz", career: "Compatibilidad laboral con IA", library: "Gestión bibliotecaria" }, statuses: { development: "En desarrollo", prototype: "Prototipo", academic: "Diseño académico", functional: "Versión funcional", released: "Versión publicada" }, types: { academic: "Proyecto académico", personal: "Proyecto personal", collaborative: "Proyecto colaborativo", hackathon: "Hackathon" } },
+  engineeringStudy: { analysis: "Análisis y diseño", modules: "Solución y funcionalidades", implementation: "Implementación técnica", stack: "Stack tecnológico", rules: "Lógica y reglas de negocio" },
   errors: { notFound: "Página no encontrada", missing: "La página que buscás no está disponible.", error: "Ocurrió un error", tryAgain: "Volver a intentar" },
 };
 
@@ -120,7 +120,7 @@ const en: typeof es = {
       ["Software Engineering", "Solution design, automated testing, technical documentation, and version control."],
     ],
   },
-  projects: { label: "Selected projects", title: "Software in action.", description: "Case studies covering architecture decisions, business rules, and implemented features.", feature: "Featured case study", previous: "Previous project", select: "Select project", caseLinks: "Case studies" },
+  projects: { label: "Selected projects", title: "Software in action.", description: "Case studies covering architecture decisions, business rules, and implemented features.", feature: "Featured case study", previous: "Previous project", select: "Select project" },
   stack: {
     title: "Technical stack",
     primary: "Core specialization",
@@ -187,8 +187,8 @@ const en: typeof es = {
     download: "Download PDF",
     newTab: "opens in a new tab",
   },
-  caseStudy: { problem: "Context and problem", solution: "Solution", role: "My role", architecture: "Technical architecture", flow: "Workflow", features: "Key features", dataModel: "Data model", rules: "Business rules", decisions: "Technical decisions", security: "Security", testing: "Software quality", lessons: "Lessons learned", stages: { implemented: "Implemented", development: "In development", design: "Functional design" }, categories: { laundry: "Business Management Software", urban: "Urban issue management", dealership: "Dealership operations", career: "AI-powered job matching", community: "Civic innovation", library: "Library management" }, statuses: { development: "In development", prototype: "Prototype", academic: "Academic design", functional: "Working version", released: "Released version" }, types: { academic: "Academic project", personal: "Personal project", collaborative: "Collaborative project", hackathon: "Hackathon" } },
-  engineeringStudy: { analysis: "Analysis and design", modules: "Solution and features", implementation: "Technical implementation", stack: "Technology stack", rules: "Business logic and rules", results: "Outcomes and lessons learned" },
+  caseStudy: { problem: "Context and problem", solution: "Solution", role: "My role", architecture: "Technical architecture", flow: "Workflow", features: "Key features", dataModel: "Data model", rules: "Business rules", decisions: "Technical decisions", evidence: "Technical evidence", security: "Security", testing: "Software quality", lessons: "Lessons learned", stages: { implemented: "Implemented", development: "In development", design: "Functional design" }, categories: { laundry: "Business Management Software", urban: "Urban issue management", dealership: "Dealership operations", career: "AI-powered job matching", library: "Library management" }, statuses: { development: "In development", prototype: "Prototype", academic: "Academic design", functional: "Working version", released: "Released version" }, types: { academic: "Academic project", personal: "Personal project", collaborative: "Collaborative project", hackathon: "Hackathon" } },
+  engineeringStudy: { analysis: "Analysis and design", modules: "Solution and features", implementation: "Technical implementation", stack: "Technology stack", rules: "Business logic and rules" },
   errors: { notFound: "Page not found", missing: "The page you’re looking for is unavailable.", error: "Something went wrong", tryAgain: "Try again" },
 };
 

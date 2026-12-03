@@ -5,7 +5,6 @@ import { ArrowLeft, ArrowRight, Check } from "lucide-react";
 import { useRef, useState, type KeyboardEvent } from "react";
 import type { Locale } from "@/i18n/locales";
 import ProjectCard, { projectIcons, type ShowcaseCopy, type ShowcaseProject } from "./ProjectCard";
-import ProjectReference from "./ProjectReference";
 import useHorizontalSwipe from "./useHorizontalSwipe";
 
 export default function ProjectShowcase({ slides, locale, copy }: { slides: ShowcaseProject[]; locale: Locale; copy: ShowcaseCopy }) {
@@ -65,12 +64,6 @@ export default function ProjectShowcase({ slides, locale, copy }: { slides: Show
               </button>;
             })}
           </div>
-          <details className="showcase-case-links">
-            <summary>{copy.caseLinks}</summary>
-            <ul role="list">
-              {slides.map((project) => <li key={project.slug}><ProjectReference project={project} locale={locale} /></li>)}
-            </ul>
-          </details>
           <div className="showcase-controls" onKeyDown={selectWithKeyboard}>
             <span className="showcase-count" role="status">
               {position(index)} / {total}

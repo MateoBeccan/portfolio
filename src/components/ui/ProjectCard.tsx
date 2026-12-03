@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, BookOpen, Building2, CarFront, Layers3, MapPin, ScanText } from "lucide-react";
+import { ArrowUpRight, BookOpen, CarFront, Layers3, MapPin, ScanText } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import type { Project, Technology } from "@/types/project";
 import type { Dictionary } from "@/i18n/dictionary";
@@ -8,7 +8,7 @@ import type { Locale } from "@/i18n/locales";
 import SkillBadge from "./SkillBadge";
 import TechnicalText from "./TechnicalText";
 
-export const projectIcons = { laundry: Layers3, urban: MapPin, dealership: CarFront, career: ScanText, community: Building2, library: BookOpen };
+export const projectIcons = { laundry: Layers3, urban: MapPin, dealership: CarFront, career: ScanText, library: BookOpen };
 
 export type ShowcaseProject = Pick<Project, "slug" | "title" | "shortTitle" | "summary" | "category" | "type" | "status" | "featured" | "technologies" | "coverImage" | "repositoryUrl" | "demoUrl"> & { highlights: string[] };
 export type ShowcaseCopy = {
@@ -17,7 +17,6 @@ export type ShowcaseCopy = {
   next: string;
   select: string;
   viewProject: string;
-  caseLinks: string;
   caseStudy: Pick<Dictionary["caseStudy"], "categories" | "types" | "statuses">;
 };
 

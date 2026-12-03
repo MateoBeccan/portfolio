@@ -9,6 +9,19 @@ function projectImage(folder: string, file: string, width: number, height: numbe
   return { src: `/projects/${folder}/${file}.webp`, size: { width, height }, title, alt, caption };
 }
 
+const dealershipRevision = "https://github.com/MateoBeccan/concesionaria/blob/ab22628f2d527c4ad6c49722ccf6c5e0062918c5";
+const libraryRelease = "https://github.com/MateoBeccan/hogwarts-library/blob/v1.0.0";
+const cityRepository = "https://github.com/MateoBeccan/cityfix/blob/master";
+const jobRevision = "https://github.com/MateoBeccan/jobmatch-ai/blob/3494b6d57cf3db1fece6e70fab980eebe370d903";
+
+function decision(titleEs: string, titleEn: string, descriptionEs: string, descriptionEn: string) {
+  return { title: l(titleEs, titleEn), description: l(descriptionEs, descriptionEn) };
+}
+
+function source(href: string, labelEs: string, labelEn: string) {
+  return { href, label: l(labelEs, labelEn) };
+}
+
 export const projects: Project[] = [
   {
     slug: "mira-que-te-lavo",
@@ -35,10 +48,27 @@ export const projects: Project[] = [
       "El personal registra cobros y pagos ya efectuados desde un panel interno.",
       "Staff use an internal dashboard to record completed customer and supplier payments.",
     ),
+    technicalDecisions: [
+      decision("Flujo de pedido documentado", "Documented order workflow",
+        "El caso de uso separa el alta del pedido de la asignación de prendas y servicios. El formulario refleja ese orden y permite revisar su detalle antes de guardarlo.",
+        "The use case separates order entry from garment and service selection. The form follows that sequence so staff can review the details before saving."),
+      decision("Saldo vinculado al pedido", "Order-level balance",
+        "La consulta de cobros muestra total y saldo por pedido. El diseño usa el saldo pendiente como límite del cobro para evitar imputaciones por encima de lo adeudado.",
+        "The collection screen shows the total and outstanding balance per order. The design caps collections at the outstanding amount to prevent overpayment."),
+      decision("Arqueo separado del saldo general", "Cash reconciliation",
+        "La consulta distingue efectivo disponible, saldo general y movimientos por medio de pago. Esto permite comparar el efectivo contado con el esperado al cierre.",
+        "The register view separates cash on hand, the overall balance, and movements by payment method. Staff can compare counted and expected cash at closing."),
+    ],
+    evidence: {
+      note: l(
+        "Las capturas de la versión GeneXus muestran el alta, la consulta del saldo y el reporte de movimientos de caja.",
+        "Screenshots from the GeneXus version show order entry, the outstanding balance, and the cash movement report.",
+      ),
+    },
     engineeringStudy: {
       analysis: l(
-        "Relevé requerimientos funcionales y no funcionales e identifiqué actores y casos de uso. Modelé las entidades y sus relaciones y documenté los procesos y validaciones a nivel funcional y técnico.",
-        "I gathered functional and non-functional requirements, identified actors and use cases, modeled the entities and relationships, and wrote functional and technical documentation for workflows and validations.",
+        "Relevé el alta de pedidos, la imputación de cobros y la consulta de caja como recorridos separados. El modelo relaciona clientes y pedidos con el detalle de prendas y servicios, y vincula cobros y pagos con movimientos de caja.",
+        "I mapped order entry, payment allocation, and cash register review as distinct workflows. The model connects customers and orders to garment and service details and links customer and supplier payments to cash movements.",
       ),
       modules: [
         { title: l("Pedidos y servicios", "Orders and services"), description: l("Registro de prendas, servicios y fechas de entrega por pedido.", "Record garments, services, and delivery dates for each order.") },
@@ -50,12 +80,10 @@ export const projects: Project[] = [
       ],
       implementation: l(
         [
-          "El sistema sigue un enfoque basado en modelos. Usa Transactions y Business Components para la persistencia e integridad de datos, Procedures para centralizar la lógica de negocio y Web Panels para implementar interfaces operativas personalizadas.",
-          "La solución combina componentes reutilizables, validaciones de negocio y control transaccional para mantener la consistencia de las operaciones.",
+          "Documenté casos de uso y validaciones para el alta del pedido, el saldo y el arqueo. En GeneXus, las Transactions y los Business Components representan el modelo y la persistencia. Los Procedures encapsulan reglas y los Web Panels exponen las operaciones.",
         ],
         [
-          "The system follows a model-driven approach. Transactions and Business Components handle data persistence and integrity, Procedures centralize business logic, and Web Panels provide interfaces tailored to daily operations.",
-          "Reusable components, business validations, and transaction controls keep operations consistent.",
+          "I documented use cases and validation rules for order entry, outstanding balances, and cash reconciliation. In GeneXus, Transactions and Business Components represent the model and persistence. Procedures encapsulate rules and Web Panels expose operations.",
         ],
       ),
       rules: [
@@ -72,10 +100,6 @@ export const projects: Project[] = [
           description: l("Los cobros y pagos requieren una caja abierta. Para pagar en efectivo a proveedores, la caja debe tener fondos suficientes.", "Customer and supplier payments require an open register. Cash payments to suppliers also require sufficient cash on hand."),
         },
         {
-          title: l("Integridad transaccional", "Transactional integrity"),
-          description: l("Commit confirma los cambios del registro. Si falla el guardado del cobro o pago asociado, Rollback revierte el movimiento de caja.", "Commit persists the changes. If saving the linked customer or supplier payment fails, Rollback reverses the cash movement."),
-        },
-        {
           title: l("Trazabilidad de operaciones", "Transaction traceability"),
           description: l("Cada cobro enlaza un pedido con un ingreso de caja y cada pago enlaza una compra con un egreso.", "Each customer payment links an order to an inflow, and each supplier payment links a purchase to an outflow."),
         },
@@ -84,16 +108,6 @@ export const projects: Project[] = [
           description: l("Al cerrar la caja, el sistema calcula el efectivo esperado con el saldo inicial y los movimientos en efectivo, y registra la diferencia con el conteo.", "At closing, the system calculates expected cash from the opening balance and cash transactions, then records any difference from the cash counted."),
         },
       ],
-      results: l(
-        [
-          "El proyecto permitió transformar requerimientos empresariales en una solución funcional, consolidando competencias en análisis de sistemas, modelado relacional, implementación de lógica de negocio, integridad transaccional y documentación técnica.",
-          "La experiencia reforzó la importancia de comprender los procesos del negocio antes de diseñar e implementar una solución de software.",
-        ],
-        [
-          "The project turned business requirements into a working system and deepened my skills in systems analysis, relational modeling, business logic, transactional integrity, and technical documentation.",
-          "It reinforced the importance of understanding business processes before designing and implementing software.",
-        ],
-      ),
     },
     screenshots: [
       {
@@ -155,10 +169,10 @@ export const projects: Project[] = [
     status: "development",
     repositoryUrl: "https://github.com/MateoBeccan/concesionaria",
     backendFocus: true,
-    technicalHighlights: l(["Vencimiento de reservas", "Pagos en distintas monedas", "Validación de saldo"], ["Reservation expiration", "Multi-currency payments", "Balance validation"]),
+    technicalHighlights: l(["Confirmación idempotente", "Vencimiento de reservas", "Validación de saldo"], ["Idempotent confirmation", "Reservation expiration", "Balance validation"]),
     technologies: ["Java", "Spring Boot", "Vue.js", "MySQL", "JHipster", "Spring Data JPA", "Hibernate", "Liquibase", "REST APIs", "JUnit", "Maven"],
     summary: l("Operaciones comerciales de una concesionaria, desde la disponibilidad de vehículos hasta la reserva, el cobro y el cierre de la venta.", "Dealership operations from vehicle availability through reservations, payment collection, and sale confirmation."),
-    description: l("Sistema de gestión comercial que conecta el catálogo de vehículos, las unidades en inventario y los clientes con las reservas, ventas y pagos. Un asistente guía la operación y deja visibles el importe pagado y el saldo pendiente.", "A dealership system that connects the vehicle catalog, stock units, and customers with reservations, sales, and payments. A guided sales workflow keeps the amount paid and outstanding balance visible."),
+    description: l("Sistema comercial para reservar vehículos, aplicar pagos en distintas monedas y confirmar ventas. El backend controla la disponibilidad y el saldo, y permite reintentar la confirmación con la misma clave.", "A dealership system for reserving vehicles, applying payments in multiple currencies, and confirming sales. The backend checks availability and outstanding balances and supports confirmation retries with the same key."),
     problem: l("El equipo comercial necesita conocer la disponibilidad de cada unidad mientras registra señas, recibe pagos en distintas monedas y consulta cuánto falta cobrar para cerrar la operación.", "Sales staff need to know which units are available while recording deposits, accepting payments in different currencies, and tracking how much remains due."),
     solution: l("Centralizar la operación en un asistente que vincula cliente, unidad y pagos. La API comprueba las condiciones de cada etapa y actualiza los estados de inventario cuando se confirma una reserva o venta.", "A guided workflow connects the customer, vehicle unit, and payments. The API validates each step and updates inventory status when a reservation or sale is confirmed."),
     role: l("Participé en el modelado, las reglas de negocio y el desarrollo de las vistas administrativas y los endpoints.", "I contributed to domain modeling, business rules, admin views, and API endpoints."),
@@ -176,15 +190,38 @@ export const projects: Project[] = [
       ["Make, model, and vehicle describe the catalog. Inventory represents the stock unit and tracks its status changes.", "An operation links the customer to inventory and records the reservation, sale, and payments separately. Original and applied amounts make the effect of currency conversion traceable."],
     ),
     businessRules: l(
-      ["El inventario cambia entre disponible, reservado y vendido según la operación.", "La reserva aplica una seña mínima configurable del 10 % sobre el valor del vehículo y un vencimiento predeterminado de 30 días.", "La venta se confirma con saldo en cero. Un pago convertido no puede exceder el saldo pendiente."],
-      ["Inventory moves through available, reserved, and sold states as the operation progresses.", "A reservation uses a configurable minimum deposit of 10% of the vehicle value and defaults to a 30-day expiry.", "A sale can be confirmed once the outstanding balance is zero. A converted payment cannot exceed the remaining balance."],
+      ["El inventario cambia entre disponible, reservado y vendido según la operación.", "La reserva exige una seña mínima y vence según el plazo configurado.", "La venta se confirma con saldo en cero. Un pago convertido no puede exceder el saldo pendiente."],
+      ["Inventory moves through available, reserved, and sold states as the operation progresses.", "A reservation requires a minimum deposit and expires after the configured term.", "A sale can be confirmed once the outstanding balance is zero. A converted payment cannot exceed the remaining balance."],
     ),
-    technicalDecisions: l(
-      ["Separar catálogo e inventario permite conservar los datos del vehículo mientras cambia la disponibilidad comercial.", "El historial de inventario registra las transiciones provocadas por reservas y ventas. Los servicios de cobro aplican la conversión antes de actualizar el saldo."],
-      ["Separating catalog and inventory keeps vehicle data stable as commercial availability changes.", "Inventory history records transitions caused by reservations and sales. Payment services apply currency conversion before updating the balance."],
-    ),
+    technicalDecisions: [
+      decision("Confirmación idempotente", "Idempotent confirmation",
+        "La API asocia la clave al usuario, a la operación y al hash de la solicitud. Un reintento equivalente recupera la respuesta guardada y una solicitud distinta con la misma clave se rechaza.",
+        "The API binds the key to the user, operation, and request hash. An equivalent retry returns the stored response. A different request with the same key is rejected."),
+      decision("Bloqueos sobre inventario y saldo", "Inventory and balance locks",
+        "Las consultas con bloqueo pesimista protegen las filas de inventario y venta durante las operaciones que verifican disponibilidad y saldo.",
+        "Pessimistic queries lock inventory and sale rows while the corresponding operations check availability and the remaining balance."),
+      decision("Importe original y aplicado", "Original and applied amounts",
+        "El cobro conserva la moneda y el monto de origen. El importe convertido se compara con el saldo antes de registrarse y queda disponible para conciliación.",
+        "A payment retains its original amount and currency. The converted amount is checked against the balance before it is recorded and is available for reconciliation."),
+      decision("Vencimiento automatizado", "Automated expiration",
+        "Una tarea programada delega al servicio el vencimiento de las reservas. El dominio registra la transición y libera la unidad cuando corresponde.",
+        "A scheduled job delegates reservation expiration to the service. The domain records the transition and releases the unit when appropriate."),
+    ],
+    evidence: {
+      metrics: [{ value: 41, label: l("entidades JPA", "JPA entities") }],
+      note: l("Conteo de clases anotadas con @Entity en la revisión ab22628.", "Count of classes annotated with @Entity at revision ab22628."),
+      links: [
+        source("https://github.com/MateoBeccan/concesionaria/tree/ab22628f2d527c4ad6c49722ccf6c5e0062918c5/src/main/java/com/concesionaria/app/domain", "Entidades JPA", "JPA entities"),
+        source(dealershipRevision + "/src/main/java/com/concesionaria/app/service/impl/VentaConfirmacionServiceImpl.java", "Confirmación de venta", "Sale confirmation"),
+        source(dealershipRevision + "/concesionaria.jdl", "Modelo JDL", "JDL model"),
+      ],
+      image: {
+        src: "/methodology/design.webp",
+        alt: l("Diagrama con las relaciones entre marca, modelo, vehículo y detalle de venta.", "Diagram showing relationships between make, model, vehicle, and sale line item."),
+        caption: l("Extracto del modelo relacional del catálogo y la venta.", "Excerpt from the relational model for the vehicle catalog and sales."),
+      },
+    },
     testing: l(["El código incluye pruebas de servicios para confirmación de ventas, actualización del inventario y registro de pagos, además de pruebas de integración de recursos REST."], ["The repository includes service tests for sale confirmation, inventory synchronization, and payment registration, along with REST resource integration tests."]),
-    lessonsLearned: l(["Modelar la disponibilidad y el cobro como estados independientes permite expresar transiciones comerciales y validarlas en los servicios."], ["Modeling availability and payment as independent states makes commercial transitions explicit and testable at the service layer."]),
     screenshots: [
       projectImage("concesionaria", "panel", 1917, 905, l("Panel de operaciones", "Operations dashboard"), l("Panel administrativo con indicadores de inventario, reservas y ventas.", "Admin dashboard with inventory, reservation, and sales indicators."), l("El panel reúne la disponibilidad comercial y los accesos a las operaciones.", "The dashboard brings together stock availability and links to commercial operations.")),
       projectImage("concesionaria", "seleccion-cliente", 1608, 910, l("Selección de cliente", "Customer selection"), l("Primer paso del asistente de venta con selección de cliente y observaciones.", "First step of the sales wizard with customer selection and notes."), l("El cliente queda asociado a la operación antes de seleccionar el vehículo.", "The wizard links a customer to the operation before vehicle selection.")),
@@ -204,37 +241,51 @@ export const projects: Project[] = [
     technicalHighlights: l(["Bloqueos pesimistas", "Alquileres y pagos parciales", "Migraciones Liquibase"], ["Pessimistic locking", "Rentals and partial payments", "Liquibase migrations"]),
     technologies: ["Java 21", "Spring Boot", "Vue.js", "MySQL", "TypeScript", "Spring Security", "JWT", "Spring Data JPA", "Hibernate", "Liquibase", "REST APIs", "JUnit", "Maven"],
     summary: l("Catálogo bibliográfico y alquiler de ejemplares físicos, con control de disponibilidad, devoluciones y pagos parciales.", "A library catalog and physical book rental system with availability tracking, returns, and partial payments."),
-    description: l("Aplicación web de gestión bibliotecaria que separa el catálogo de las copias físicas y organiza los alquileres por cliente. Incluye seguimiento de devoluciones y saldos, con acceso diferenciado para administración y atención.", "A library management web application that separates catalog records from physical copies and organizes rentals by customer. It tracks returns and balances, with distinct access for administrators and staff."),
+    description: l("Aplicación de alquiler bibliotecario que sigue cada ejemplar físico y conserva la tarifa aplicada. El backend protege la disponibilidad y el saldo ante operaciones concurrentes.", "A library rental application that tracks each physical copy and preserves the rate charged. The backend protects availability and balances during concurrent operations."),
     problem: l("Una obra puede tener varias copias con distinta disponibilidad. El personal necesita saber qué ejemplar salió, cuándo vuelve y qué saldo queda, incluso si cambia la tarifa de catálogo.", "A title can have several copies with different availability. Staff need to know which copy is out, when it is due back, and what remains payable, even if the catalog rate changes."),
     solution: l("Un catálogo relaciona libros con ejemplares individuales. El alquiler conserva una línea por copia, registra el precio aplicado y coordina la disponibilidad con los cambios de estado.", "The catalog links books to individual copies. A rental stores one line per copy, retains the applied price, and updates availability as its status changes."),
-    role: l("Implementé la API REST, el flujo de alquiler y pagos, la autenticación por roles y la integración de la interfaz Vue. El historial registra también mi trabajo sobre los códigos de ejemplar y la normalización de autores.", "I implemented the REST API, rental and payment workflows, role-based authentication, and Vue interface integration. The repository history also records my work on copy codes and normalized author records."),
+    role: l("Implementé la API REST, el flujo de alquiler y pagos y la autenticación por roles. Después integré la interfaz Vue.", "I implemented the REST API, rental and payment workflows, and role-based authentication. I integrated the Vue interface in a later version."),
     architecture: {
       steps: ["Vue.js / TypeScript", "REST / Spring Security", l("Controladores y DTO", "Controllers and DTOs"), l("Servicios de dominio", "Domain services"), "JPA / MySQL"],
-      description: l("La SPA Vue.js usa Axios para acceder a una API REST Spring Boot. Los controladores reciben DTO validados y los servicios transaccionales aplican las reglas de alquiler y pago. Spring Data JPA con Hibernate persiste en MySQL. Liquibase gestiona el esquema inicial y sus cambios.", "The Vue.js SPA uses Axios to call a Spring Boot REST API. Controllers accept validated DTOs, and transactional services enforce rental and payment rules. Spring Data JPA and Hibernate persist to MySQL. Liquibase manages the initial schema and later changes."),
+      description: l("En el backend público v1.0.0, Spring Boot recibe DTO validados y los servicios transaccionales aplican las reglas de alquiler y pago. JPA persiste en MySQL y Liquibase versiona el esquema. La interfaz Vue se incorporó después.", "In the public v1.0.0 backend, Spring Boot accepts validated DTOs and transactional services enforce rental and payment rules. JPA persists data in MySQL and Liquibase versions the schema. The Vue interface was added later."),
     },
     flow: [l("Elegir cliente activo", "Choose active customer"), l("Seleccionar ejemplares", "Select physical copies"), l("Confirmar plazo y total", "Confirm due date and total"), l("Registrar pagos y devolución", "Record payments and return")],
     features: [{ stage: "implemented", items: l(
-      ["Gestión de libros, categorías, autores, clientes y ejemplares con código individual.", "Creación de alquileres con selección de cliente y ejemplares disponibles. Consulta filtrada por estado, finalización y cancelación.", "Pagos parciales vinculados al alquiler y consulta del saldo. Los roles delimitan el alcance administrativo."],
-      ["Manage books, categories, authors, customers, and individually coded copies.", "Create rentals by selecting a customer and available copies. Filter by status, complete rentals, or cancel them.", "Record partial payments against a rental and review its balance. Staff and administrators have different permissions."],
+      ["Gestión de libros, categorías, clientes y ejemplares físicos.", "Creación de alquileres con selección de cliente y ejemplares disponibles. Consulta filtrada por estado, finalización y cancelación.", "Pagos parciales vinculados al alquiler y consulta del saldo. Los roles delimitan el alcance administrativo."],
+      ["Manage books, categories, customers, and physical copies.", "Create rentals by selecting a customer and available copies. Filter by status, complete rentals, or cancel them.", "Record partial payments against a rental and review its balance. Staff and administrators have different permissions."],
     ) }],
     dataModel: l(
-      ["Cada libro pertenece a una categoría, puede relacionarse con varios autores y agrupa sus ejemplares físicos.", "El alquiler pertenece a un cliente. Cada detalle enlaza un ejemplar y conserva su tarifa histórica. Los pagos registran movimientos independientes sobre el mismo alquiler."],
-      ["Each book belongs to a category, can reference multiple authors, and groups its physical copies.", "A rental belongs to a customer. Each rental line links a copy and retains its historical rate. Individual payments are recorded against the rental."],
+      ["Cada libro pertenece a una categoría y agrupa sus ejemplares físicos.", "El alquiler pertenece a un cliente. Cada detalle enlaza un ejemplar y conserva su tarifa histórica. Los pagos registran movimientos independientes sobre el mismo alquiler."],
+      ["Each book belongs to a category and groups its physical copies.", "A rental belongs to a customer. Each rental line links a copy and retains its historical rate. Individual payments are recorded against the rental."],
     ),
     businessRules: l(
       ["El cliente y el libro deben estar activos. Solo se pueden seleccionar ejemplares disponibles, sin repeticiones y dentro de límites configurables de cantidad y duración.", "La creación pasa los ejemplares a alquilados. Finalizar o cancelar devuelve su disponibilidad.", "El importe de un pago debe ser positivo y no superar el saldo. Un alquiler cancelado rechaza pagos, y uno finalizado puede recibirlos si queda saldo."],
       ["The customer and book must be active. Only available copies can be selected, with no duplicates and within configurable quantity and duration limits.", "Creating a rental marks its copies as rented. Completing or cancelling a rental restores availability.", "Payment amounts must be positive and within the remaining balance. Cancelled rentals reject payments, and completed rentals can still receive payment if a balance remains."],
     ),
-    technicalDecisions: l(
-      ["El bloqueo pesimista en las transacciones de alquiler y pago protege la disponibilidad y el saldo frente a operaciones concurrentes.", "El detalle conserva la tarifa diaria aplicada al crear el alquiler. Las migraciones incorporan códigos de ejemplar y normalizan autores."],
-      ["Pessimistic locking in rental and payment transactions protects availability and balances against concurrent operations.", "Each rental line captures the daily rate when the rental is created. Migrations add copy codes and normalize author records."],
-    ),
-    security: l(
-      ["Spring Security autentica la API con JWT y utiliza bcrypt para las contraseñas. ADMIN y EMPLEADO comparten las operaciones habituales, con permisos exclusivos de administración para usuarios y acciones restringidas."],
-      ["Spring Security authenticates API requests with JWT and uses bcrypt for passwords. ADMIN and EMPLEADO can perform day-to-day operations, with user management and restricted actions reserved for administrators."],
-    ),
+    technicalDecisions: [
+      decision("Disponibilidad bajo bloqueo", "Copy availability under lock",
+        "El servicio bloquea los ejemplares antes de comprobar su disponibilidad. La creación del alquiler y el cambio de estado de las copias se guardan en la misma transacción.",
+        "The service locks physical copies before checking availability. It creates the rental and updates copy status in the same transaction."),
+      decision("Saldo protegido en cada cobro", "Balance guarded on each payment",
+        "El servicio bloquea el alquiler antes de calcular el saldo y validar el importe. Los pagos concurrentes se evalúan sobre el saldo correspondiente a cada operación.",
+        "The service locks the rental before calculating the balance and validating the amount. Concurrent payments are evaluated against the balance at the time of each operation."),
+      decision("Tarifa histórica por ejemplar", "Historical rate per copy",
+        "El detalle guarda la tarifa diaria aplicada a cada ejemplar. Un cambio posterior de precio deja intacto el importe del alquiler registrado.",
+        "Each line item stores the daily rate applied to its copy. Later price changes leave the recorded rental amount intact."),
+      decision("Permisos por rol", "Role-based permissions",
+        "Spring Security verifica el JWT. ADMIN y EMPLEADO pueden operar alquileres y pagos, y la administración de usuarios queda reservada a ADMIN.",
+        "Spring Security verifies the JWT. ADMIN and EMPLEADO can handle rentals and payments. User management is restricted to ADMIN."),
+    ],
+    evidence: {
+      metrics: [{ value: 40, label: l("pruebas de backend aprobadas", "backend tests passed") }],
+      note: l("Suite del tag público v1.0.0, ejecutada el 30/11/2026 con H2 y MySQL local. La galería muestra la interfaz Vue de una versión posterior.", "Public v1.0.0 test suite run on November 30, 2026, with H2 and local MySQL. The gallery shows the Vue interface from a later version."),
+      links: [
+        source(libraryRelease + "/src/main/java/com/hogwarts/library/service/impl/AlquilerServiceImpl.java", "Servicio de alquileres", "Rental service"),
+        source(libraryRelease + "/src/main/java/com/hogwarts/library/service/impl/PagoServiceImpl.java", "Servicio de pagos", "Payment service"),
+        source("https://github.com/MateoBeccan/hogwarts-library/tree/v1.0.0/src/test/java/com/hogwarts/library", "Suite del backend v1.0.0", "Backend v1.0.0 test suite"),
+      ],
+    },
     testing: l(["El repositorio incluye pruebas de servicios, autenticación, autorización y migraciones Liquibase."], ["The repository includes service, authentication, authorization, and Liquibase migration tests."]),
-    lessonsLearned: l(["Separar la obra de su unidad física facilita controlar disponibilidad. Guardar la tarifa histórica permite conservar el significado del total a lo largo del tiempo."], ["Separating bibliographic records from physical copies makes availability easier to track. Storing historical rates keeps the rental total meaningful over time."]),
     screenshots: [
       projectImage("hogwarts", "ejemplares", 1897, 862, l("Inventario de ejemplares", "Copy inventory"), l("Tabla de ejemplares con códigos, tarifas y estados de disponibilidad.", "Copy inventory table with identification codes, rates, and availability statuses."), l("La vista organiza las copias físicas y ofrece filtros por estado.", "The view lists physical copies and offers status filters.")),
       projectImage("hogwarts", "alquileres", 1892, 853, l("Listado de alquileres", "Rental list"), l("Tabla de alquileres con fechas de vencimiento, devolución y filtros de estado.", "Rental table with due dates, return dates, and status filters."), l("El personal puede consultar alquileres activos, finalizados y cancelados.", "Staff can review active, completed, and cancelled rentals.")),
@@ -254,16 +305,82 @@ export const projects: Project[] = [
     technologies: ["Java 21", "Spring Boot", "Spring Security", "Spring Data JPA", "Hibernate", "MySQL", "JWT", "React", "Vite", "Tailwind CSS", "Swagger / OpenAPI", "REST APIs", "Maven"],
     repositoryUrl: "https://github.com/MateoBeccan/cityfix",
     summary: l("Registro y seguimiento de reclamos urbanos con perfiles diferenciados e historial de estados.", "Urban issue reporting and tracking with distinct user roles and a status history."),
-    description: l("Plataforma donde vecinos reportan incidencias y operadores gestionan su resolución. La API aplica permisos por perfil y mantiene el historial de cada reclamo.", "A platform where residents report local issues and operators manage their resolution. The API enforces role-based permissions and records each issue’s history."),
+    description: l("Plataforma donde vecinos reportan incidencias y operadores gestionan su resolución. La API aplica permisos por rol y titularidad y registra el historial de estados.", "A platform where residents report local issues and operators manage their resolution. The API enforces access by role and ownership and records status history."),
     problem: l("Los reportes dispersos entre distintos canales dificultan saber quién debe atender una incidencia y en qué estado se encuentra.", "When reports arrive through different channels, it is difficult to see who is responsible for an issue and where it stands."),
-    solution: l("Un flujo que conecta el alta, la clasificación y la gestión operativa de los reclamos con una vista de seguimiento.", "One workflow connects submission, categorization, and operator actions with a view for tracking progress."),
+    solution: l("Una API REST conecta el alta de reclamos con la gestión de estados y un feed paginado con filtros por categoría y estado.", "A REST API connects issue submission and status management with a paginated feed filtered by category and status."),
     role: l("Desarrollé la API, la integración JWT y la interfaz en React.", "I built the API, JWT integration, and React interface."),
     architecture: { steps: ["React", "REST API / Spring Security", l("Servicios", "Services"), "JPA / MySQL"], description: l("Los controladores exponen el contrato REST. Los servicios gestionan reclamos y cambios de estado, y JPA persiste los datos en MySQL.", "Controllers expose the REST contract. Services manage reports and status changes, and JPA stores the data in MySQL.") },
     flow: [l("Ciudadano registra el reclamo", "Resident submits a report"), l("La API valida y registra", "API validates and saves"), l("Operador gestiona", "Operator reviews"), l("Se actualiza el estado", "Status is updated"), l("Ciudadano consulta el progreso", "Resident checks progress")],
     features: [{ stage: "implemented", items: l(["Registro y consulta de reclamos por categoría y estado.", "Historial de cambios y gestión de estados por operadores.", "Feed comunitario con comentarios y apoyos."], ["Submission and lookup of reports by category and status.", "Status history and operator-led updates.", "Community feed with comments and reactions."]) }],
     businessRules: l(["El rol CIUDADANO administra sus reclamos. OPERADOR puede consultar los reclamos y actualizar estados. ADMIN cuenta con permisos de administración."], ["The CIUDADANO role manages its own reports. OPERADOR can review reports and update their status. ADMIN has administrative permissions."]),
-    security: l(["JWT y autorización en los endpoints según perfil y propiedad del reclamo."], ["JWT and endpoint authorization based on role and report ownership."]),
-    technicalDecisions: l(["Conservar un historial permite rastrear los cambios sin perder estados anteriores.", "Swagger/OpenAPI documenta el contrato para que la interfaz y la API puedan evolucionar por separado."], ["A status history makes changes traceable while preserving earlier states.", "Swagger/OpenAPI documents the contract so that the UI and API can evolve independently."]),
+    technicalDecisions: [
+      decision("Autorización por titularidad", "Ownership-based authorization",
+        "La API combina el rol del JWT con la titularidad del reclamo en las rutas del vecino. Los permisos sobre un recurso se validan del lado del servidor.",
+        "The API checks both the JWT role and issue ownership on resident routes. Resource permissions are enforced on the server."),
+      decision("Historial de estados", "Status history",
+        "Cada cambio registrado conserva el estado, el autor, la fecha y la observación. El seguimiento recupera el contexto de los cambios anteriores.",
+        "Each logged change records the status, author, timestamp, and note. The history provides context for earlier updates."),
+      decision("Contrato REST documentado", "Documented REST contract",
+        "OpenAPI expone el contrato y el esquema de autenticación Bearer. La documentación permite distinguir las operaciones públicas de las que requieren permisos.",
+        "OpenAPI describes the contract and Bearer authentication scheme. Consumers can distinguish public operations from those requiring permissions."),
+      decision("Feed paginado y filtrable", "Paginated, filterable feed",
+        "La API recibe página, tamaño, categoría y estado. El cliente puede cargar resultados acotados y cambiar filtros desde la misma vista.",
+        "The API accepts page, page size, category, and status. The client can load bounded results and change filters from the same view."),
+    ],
+    evidence: {
+      metrics: [
+        { value: 47, label: l("operaciones HTTP", "HTTP operations") },
+        { value: 32, label: l("rutas documentadas", "documented paths") },
+        { value: 3, label: l("roles de usuario", "user roles") },
+      ],
+      note: l("Conteo del contrato OpenAPI exportado localmente. Roles contrastados con las reglas de acceso del backend.", "Counts from the locally exported OpenAPI contract. Roles checked against the backend access rules."),
+      links: [
+        source(cityRepository + "/src/main/java/com/backend/cityfix/config/OpenApiConfig.java", "Configuración OpenAPI", "OpenAPI configuration"),
+        source(cityRepository + "/src/main/java/com/backend/cityfix/controller/ClaimController.java", "API de reclamos", "Issue API"),
+      ],
+      image: {
+        src: "/methodology/documentation.webp",
+        alt: l("Swagger UI de CityFix con autorización Bearer y operaciones de autenticación.", "CityFix Swagger UI showing Bearer authorization and authentication operations."),
+        caption: l("Captura de Swagger UI con el backend ejecutándose en local.", "Swagger UI screenshot from a local backend run."),
+      },
+    },
+    screenshots: [
+      {
+        src: "/projects/cityfix/home.png",
+        size: { width: 1917, height: 907 },
+        title: l("Inicio de CityFix", "CityFix homepage"),
+        alt: l("Página de inicio con accesos al panel y a los reclamos públicos.", "Homepage with links to the dashboard and public reports."),
+        caption: l("La portada explica cómo registrar un reclamo y seguir su resolución.", "The homepage explains how to submit a report and track its resolution."),
+      },
+      {
+        src: "/projects/cityfix/dashboard-ciudadano.png",
+        size: { width: 1896, height: 902 },
+        title: l("Panel ciudadano", "Resident dashboard"),
+        alt: l("Panel ciudadano sin reclamos, con contadores por estado y un botón para crear uno nuevo.", "Empty resident dashboard with status counts and a button to submit a new report."),
+        caption: l("El vecino puede iniciar un reclamo y consultar su actividad reciente desde el panel.", "Residents can start a report and review recent activity from the dashboard."),
+      },
+      {
+        src: "/projects/cityfix/reclamo.png",
+        size: { width: 1901, height: 905 },
+        title: l("Mis reclamos", "My reports"),
+        alt: l("Listado personal con filtros por estado y un reclamo pendiente sobre una vereda rota.", "Personal report list with status filters and a pending report about a damaged sidewalk."),
+        caption: l("El vecino puede filtrar sus reclamos y consultar el estado de cada uno.", "Residents can filter their reports and check the status of each one."),
+      },
+      {
+        src: "/projects/cityfix/feed.png",
+        size: { width: 1900, height: 906 },
+        title: l("Reclamos públicos", "Public reports"),
+        alt: l("Feed con filtros por estado y categoría, y un reclamo resuelto con foto y comentarios.", "Feed with status and category filters and a resolved report with a photo and comments."),
+        caption: l("La comunidad puede consultar reclamos públicos, dejar comentarios y apoyar reportes.", "The community can browse public reports, leave comments, and support reports."),
+      },
+      {
+        src: "/projects/cityfix/dashboard.png",
+        size: { width: 1917, height: 902 },
+        title: l("Panel de administración", "Admin dashboard"),
+        alt: l("Panel con métricas y accesos de gestión para reclamos, usuarios, categorías y estados.", "Dashboard with metrics and management links for reports, users, categories, and statuses."),
+        caption: l("El personal de administración puede gestionar los reclamos, los accesos y los catálogos desde un mismo lugar.", "Administrators can manage reports, access, and catalogs from one place."),
+      },
+    ],
   },
   {
     slug: "jobmatch-ai",
@@ -276,15 +393,40 @@ export const projects: Project[] = [
     technicalHighlights: l(["Validación de evidencias", "Puntuación explicable"], ["Evidence validation", "Explainable scoring"]),
     technologies: ["Java 21", "Spring Boot", "React", "TypeScript", "Vite", "Google Gemini", "REST APIs", "JUnit", "Maven"],
     summary: l("Compara un CV con una oferta laboral y explica qué requisitos se cumplen, qué falta y cómo preparar la postulación.", "Compares a résumé with a job posting and explains which requirements are met, where gaps remain, and how to prepare an application."),
-    description: l("Proyecto colaborativo de CoderCup AI. La herramienta organiza la comparación de un CV con una vacante para que el candidato pueda revisar la evidencia detrás del resultado.", "A collaborative CoderCup AI project. The application compares a résumé with a job posting so candidates can review the evidence behind the result."),
+    description: l("Proyecto colaborativo de CoderCup AI que compara un CV con una vacante. El análisis contrasta la evidencia del CV y usa reglas explícitas para explicar el puntaje.", "A collaborative CoderCup AI project that compares a résumé with a job posting. The analysis checks the supporting evidence and uses explicit rules to explain the score."),
     problem: l("Comparar CV y oferta requiere distinguir requisitos críticos, experiencia demostrable y brechas que pueden pasar inadvertidas.", "Comparing a résumé with a job posting involves spotting critical requirements, supporting evidence, and gaps that can be easy to miss."),
     solution: l("La persona carga su CV e ingresa la oferta como texto o imagen. La aplicación organiza requisitos, evidencias y brechas en una vista de compatibilidad con recomendaciones.", "Candidates upload a résumé and provide the job description as text or an image. The application organizes requirements, evidence, and gaps into a compatibility report with practical recommendations."),
-    role: l("Contribuí al backend con validación de evidencias, explicaciones del análisis, calibración de puntuación para requisitos críticos y pruebas de evaluación.", "I contributed to the backend by validating evidence, explaining results, calibrating scores for critical requirements, and adding evaluation tests."),
+    role: l("El equipo construyó la aplicación. Mi aporte al backend abarcó la validación de evidencia, la explicación de resultados, la calibración de requisitos críticos y las pruebas de evaluación.", "The team built the application. My backend contributions covered evidence validation, result explanations, scoring calibration for critical requirements, and evaluation tests."),
     architecture: { steps: ["React / Vite", "Spring Boot REST API", "Google Gemini", l("Validación y puntuación", "Validation and scoring")], description: l("Spring Boot procesa el PDF y orquesta el análisis con Gemini. La API valida la respuesta estructurada y calcula la compatibilidad mediante reglas explícitas antes de devolver el resultado a React.", "Spring Boot processes the PDF and orchestrates analysis with Gemini. The API validates the structured response and applies explicit scoring rules before returning the result to React.") },
     flow: [l("Carga de CV", "Upload résumé"), l("Ingreso de oferta", "Enter job posting"), l("Extracción y comparación", "Extract and compare"), l("Revisión de compatibilidad", "Review compatibility"), l("Fortalezas, brechas y recomendaciones", "Strengths, gaps, and recommendations")],
     features: [{ stage: "implemented", items: l(["Carga de CV en PDF y de la oferta como texto o imagen.", "Resumen de compatibilidad, requisitos y recomendaciones de postulación."], ["PDF résumé upload and job description input as text or image.", "Compatibility summary, requirements breakdown, and application recommendations."]) }],
-    technicalDecisions: l(["Separar la extracción asistida de la puntuación permite explicar cómo incide cada requisito en el resultado.", "La interfaz desglosa compatibilidad, evidencias y próximos pasos para que cada resultado pueda revisarse por partes."], ["Separating assisted extraction from scoring makes it possible to explain how each requirement affects the result.", "The interface breaks the result into compatibility, supporting evidence, and next steps so each part can be reviewed independently."]),
-    testing: l(["Pruebas de regresión y casos de evaluación para la validación de evidencias y las reglas de compatibilidad."], ["Regression and evaluation cases cover evidence validation and matching rules."]),
+    businessRules: l(
+      ["Los requisitos críticos parciales o faltantes pueden limitar el puntaje final."],
+      ["Partially met or missing critical requirements can cap the final score."],
+    ),
+    technicalDecisions: [
+      decision("Validación antes de analizar", "Validation before analysis",
+        "El backend verifica el archivo y extrae el texto del PDF. La oferta puede llegar como texto o imagen, con validaciones específicas para cada entrada.",
+        "The backend validates the file and extracts text from the PDF. A job posting can be submitted as text or an image, with dedicated checks for each input."),
+      decision("Evidencia contrastada", "Evidence checked against inputs",
+        "El backend contrasta la salida estructurada de Gemini con las entradas y degrada coincidencias que carecen de respaldo suficiente.",
+        "The backend checks Gemini's structured output against the inputs and downgrades matches with insufficient evidence."),
+      decision("Puntuación determinista", "Deterministic scoring",
+        "Java calcula el puntaje sobre los requisitos validados y aplica topes para requisitos críticos. La misma entrada validada produce el mismo cálculo.",
+        "Java calculates the score from validated requirements and applies caps for critical ones. The same validated input produces the same calculation."),
+      decision("Evaluación repetible", "Repeatable evaluation",
+        "Los fixtures y las regresiones prueban combinaciones de evidencia, experiencia y criticidad para comparar cambios de lógica bajo entradas controladas.",
+        "Fixtures and regression tests cover combinations of evidence, experience, and criticality so scoring changes can be compared under controlled inputs."),
+    ],
+    evidence: {
+      metrics: [{ value: 30, label: l("escenarios de evaluación", "evaluation scenarios") }],
+      note: l("Escenarios con fixtures para validar el comportamiento del análisis y la puntuación.", "Fixture-based scenarios for checking analysis and scoring behavior."),
+      links: [
+        source(jobRevision + "/src/test/java/com/codercup/jobmatchai/evaluation/GoldenEvaluationSuiteTest.java", "Suite de evaluación", "Evaluation suite"),
+        source(jobRevision + "/src/main/java/com/codercup/jobmatchai/service/AnalysisEvidenceValidator.java", "Validación de evidencias", "Evidence validator"),
+        source(jobRevision + "/src/main/java/com/codercup/jobmatchai/scoring/MatchScoreCalculator.java", "Cálculo del puntaje", "Score calculation"),
+      ],
+    },
     screenshots: [
       { ...jobMatchImage("home", "Inicio de JobMatch AI, con acceso al análisis del CV.", "JobMatch AI homepage with a link to start a résumé analysis."), size: { width: 1919, height: 1079 } },
       jobMatchImage("hom1", "Explicación de los pasos del análisis.", "Overview of the analysis steps."),
@@ -294,29 +436,6 @@ export const projects: Project[] = [
       jobMatchImage("resultado", "Resultado con evaluación de compatibilidad y lectura general.", "Results screen with compatibility assessment and an overview."),
       jobMatchImage("resultado1", "Requisitos detectados, acciones sugeridas y preguntas de entrevista.", "Identified requirements, suggested actions, and interview questions."),
     ],
-  },
-  {
-    slug: "conectaros",
-    title: "ConectaRos",
-    category: "community",
-    repositoryUrl: "https://github.com/Dieguito678/ConectaRos",
-    type: "hackathon",
-    status: "prototype",
-    technicalHighlights: l(["Prototipado en equipo", "Autenticación y persistencia con Supabase"], ["Team prototyping", "Supabase authentication and persistence"]),
-    event: l("Shippear · Rosario · 24 de octubre de 2026", "Shippear · Rosario · October 24, 2026"),
-    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Supabase", "PostgreSQL", "Vercel"],
-    summary: l("Prototipo ciudadano para registrar y seguir incidencias barriales, con una propuesta de participación de comercios.", "A civic prototype for reporting and tracking neighborhood issues, with a proposal for involving local businesses."),
-    description: l("Prototipo desarrollado en equipo en Shippear, Rosario. Explora cómo compartir incidencias entre vecinos y cómo sumar comercios a través de incentivos comunitarios.", "A team prototype developed at Shippear in Rosario. It explores how neighbors can share local issues and how community incentives could involve local businesses."),
-    problem: l("La información sobre incidencias barriales suele circular dispersa y es difícil seguir su evolución.", "Information about neighborhood issues tends to be scattered, making progress difficult to follow."),
-    solution: l("Un listado comunitario filtrable y una cuenta para registrar reclamos y consultar el historial propio.", "A filterable community listing and accounts for submitting reports and checking their history."),
-    role: l("Participé en el equipo que definió y construyó el prototipo durante el hackathon.", "I was part of the team that scoped and built the prototype during the hackathon."),
-    architecture: { steps: ["React / Vite", "Supabase Auth", "PostgreSQL / Supabase"], description: l("La interfaz consulta los reclamos publicados a través de Supabase. La sesión habilita el formulario de alta y el acceso a los reclamos propios.", "The UI reads published reports through Supabase. A signed-in session enables report submission and access to the resident’s own reports.") },
-    features: [
-      { stage: "implemented", items: l(["Listado de incidencias con filtros por barrio, categoría y estado.", "Autenticación, registro de reclamos y consulta del historial propio."], ["Issue listing with neighborhood, category, and status filters.", "Authentication, report submission, and a history of the user’s own reports."]) },
-      { stage: "design", items: l(["Comentarios y apoyos de la comunidad.", "Comercios embajadores, incentivos y canje de beneficios."], ["Community comments and reactions.", "Local business ambassadors, incentives, and rewards redemption."]) },
-    ],
-    technicalDecisions: l(["Supabase concentra autenticación y persistencia para acotar la infraestructura del MVP.", "El equipo priorizó un recorrido completo de consulta y registro para evaluar la idea durante el evento."], ["Supabase provides authentication and persistence, keeping the MVP infrastructure small.", "The team prioritized an end-to-end browsing and submission flow to test the idea during the event."]),
-    lessonsLearned: l(["Delimitar el flujo mínimo permitió al equipo concentrar el tiempo del hackathon en una experiencia demostrable."], ["Scoping a minimal workflow helped the team use the hackathon time to build something it could demonstrate."]),
   },
 ];
 

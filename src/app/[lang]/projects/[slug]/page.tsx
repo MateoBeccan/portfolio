@@ -11,6 +11,7 @@ import { ProjectLinks, ProjectMeta, ProjectTags } from "@/components/ui/ProjectC
 import ProjectCarousel from "@/components/ui/ProjectCarousel";
 import ProjectEngineeringStudy from "@/components/ui/ProjectEngineeringStudy";
 import ProjectFlow from "@/components/ui/ProjectFlow";
+import ProjectTechnicalEvidence from "@/components/ui/ProjectTechnicalEvidence";
 import TechnicalText from "@/components/ui/TechnicalText";
 
 type Props = PageProps<"/[lang]/projects/[slug]">;
@@ -68,7 +69,6 @@ export default async function ProjectPage({ params }: Props) {
   const details = [
     { title: copy.dataModel, items: project.dataModel },
     { title: copy.rules, items: project.businessRules },
-    { title: copy.decisions, items: project.technicalDecisions },
     { title: copy.security, items: project.security },
     { title: copy.testing, items: project.testing },
     { title: copy.lessons, items: project.lessonsLearned },
@@ -123,6 +123,7 @@ export default async function ProjectPage({ params }: Props) {
             </div>}
           </>
         )}
+        <ProjectTechnicalEvidence project={project} locale={lang} />
         <div className="case-pagination">
           <Link href={`/${lang}#projects`} prefetch={false} className="text-link"><ArrowLeft size={17} aria-hidden="true" />{ui.backProjects}</Link>
           <Link href={`/${lang}/projects/${next.slug}`} prefetch={false} className="next-project"><span className="eyebrow">{ui.next}</span><strong translate={typeof next.title === "string" ? "no" : undefined}>{nextTitle}<ArrowUpRight size={17} aria-hidden="true" /></strong></Link>

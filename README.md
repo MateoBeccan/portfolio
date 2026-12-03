@@ -1,6 +1,6 @@
 # Mateo Beccan · Portfolio profesional
 
-Portfolio bilingüe de Mateo Beccan, Software Developer en Rosario, Argentina, con foco en backend, Java, Spring Boot y SQL. La portada presenta seis casos de estudio mediante un carrusel y un índice de acceso directo. Las secciones de tecnologías y metodología enlazan los conocimientos aplicados con ejemplos de esos casos.
+Portfolio bilingüe de Mateo Beccan, Software Developer en Rosario, Argentina, con foco en backend, Java, Spring Boot y SQL. La portada presenta cinco proyectos en un carrusel con acceso a sus fichas. Las secciones de tecnologías y metodología enlazan los conocimientos aplicados con ejemplos de esos proyectos.
 
 ## Ejecutar localmente
 
@@ -44,7 +44,7 @@ Las páginas usan Server Components. La navegación interactiva, el tema y la ga
 
 ## Actualizar contenido
 
-- **Proyectos.** Agregá un objeto en `src/data/projects.ts` con un slug único, categoría, tecnologías y textos ES/EN. El orden define el carrusel, el índice y la navegación al siguiente caso. El contador se calcula desde la misma colección. `featured` identifica el proyecto principal, `shortTitle` abrevia su nombre en el selector y `backendFocus` destaca los casos alineados con el perfil Java. Escribí entre dos y cuatro evidencias breves y comprobables en `technicalHighlights`. Usá `features` para distinguir implementación, diseño y desarrollo. Cargá `repositoryUrl` y `demoUrl` solo con enlaces públicos comprobados.
+- **Proyectos.** Agregá un objeto en `src/data/projects.ts` con un slug único, categoría, tecnologías y textos ES/EN. El orden define el carrusel y la navegación al siguiente proyecto. El contador se calcula desde la misma colección. `featured` identifica el proyecto principal, `shortTitle` abrevia su nombre en el selector y `backendFocus` destaca los casos alineados con el perfil Java. Escribí entre dos y cuatro evidencias breves y comprobables en `technicalHighlights`. Usá `features` para distinguir implementación, diseño y desarrollo. Cargá `repositoryUrl` y `demoUrl` solo con enlaces públicos comprobados.
 - **Tecnologías.** Editá `src/data/skills.ts` para cambiar el foco o las categorías. Los vínculos a proyectos se derivan de su stack y distinguen la evidencia aplicada de los conocimientos complementarios. La portada agrupa las versiones de Java en una especialización y asocia SQL con los motores relacionales documentados. Para nombres localizados, usá `localized(es, en)`.
 - **Formación y credenciales.** Editá `src/data/education.ts`. Guardá el documento público en `public/certificates/`, por ejemplo `public/certificates/amazon-junior-software-developer.pdf` o `public/certificates/ingles-b1.webp`, y asigná la ruta sin `public` a `document`. Se admiten PDF, PNG, JPG, JPEG y WebP. `verificationUrl` acepta un enlace HTTPS que hayas comprobado en la entidad emisora. `credentialId` es opcional.
 - **Estado académico.** La portada y su indicador toman el período y el estado de `src/data/education.ts`. El período 2024–2026 se muestra como `completed` (Finalizado). Reservá `degreeAwarded` para el otorgamiento formal del título.
