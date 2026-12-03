@@ -23,7 +23,7 @@ export default function Projects({ locale }: { locale: Locale }) {
         </header>
         <ProjectShowcase slides={slides} locale={locale} copy={{
           feature: copy.feature, previous: copy.previous, select: copy.select,
-          next: ui.next, viewProject: ui.viewProject, caseLinks: copy.caseLinks, caseStudy: { categories, types, statuses },
+          next: ui.next, viewProject: ui.viewProject, caseStudy: { categories, types, statuses },
         }} />
       </div>
     </section>

@@ -54,10 +54,6 @@ export default function ProjectEngineeringStudy({ project, study, locale, childr
         <StudyEntries entries={study.rules} locale={locale} />
       </section>
       {children}
-      <section className={`case-section ${styles.prose}`}>
-        <h2>{copy.results}</h2>
-        {study.results[locale].map((paragraph) => <p key={paragraph}><TechnicalText>{paragraph}</TechnicalText></p>)}
-      </section>
     </>
   );
 }

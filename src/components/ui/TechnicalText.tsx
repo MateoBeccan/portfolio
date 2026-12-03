@@ -1,5 +1,5 @@
 const names = [
-  ".NET Framework", "Axios", "bcrypt", "CityFix", "ConectaRos", "Docker", "Gemini", "GeneXus",
+  ".NET Framework", "Axios", "bcrypt", "CityFix", "Docker", "Gemini", "GeneXus",
   "Git", "GitHub", "Hibernate", "Hogwarts Library", "Java", "JavaScript", "JHipster", "JobMatch AI",
   "JUnit", "LinkedIn", "Liquibase", "Maven", "Mira que te lavo", "MySQL", "OpenAPI", "PostgreSQL",
   "Python", "React", "Spring Boot", "Spring Data JPA",
