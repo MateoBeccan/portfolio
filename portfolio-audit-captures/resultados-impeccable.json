@@ -9,7 +9,7 @@
         "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
         "severity": "warning",
         "category": "slop",
-        "file": "C:\\Users\\Usuario\\Documents\\portfolio\\src\\app\\globals.css",
+        "file": "src/app/globals.css",
         "line": 434,
         "snippet": "border-left: 3px solid var(--accent)",
         "importedBy": [
@@ -22,7 +22,7 @@
         "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
         "severity": "advisory",
         "category": "slop",
-        "file": "C:\\Users\\Usuario\\Documents\\portfolio\\src\\app\\globals.css",
+        "file": "src/app/globals.css",
         "line": 185,
         "snippet": "two-axis grid-line gradient background",
         "advisory": true,

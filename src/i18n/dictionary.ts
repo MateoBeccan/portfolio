@@ -2,7 +2,7 @@ import type { Locale } from "./locales";
 
 const es = {
   nav: { home: "Inicio", about: "Sobre mí", projects: "Proyectos", skills: "Tecnologías", education: "Formación", contact: "Contacto" },
-  ui: { navigation: "Navegación principal", openMenu: "Abrir menú", closeMenu: "Cerrar menú", language: "Idioma", theme: "Tema", light: "Activar tema claro", dark: "Activar tema oscuro", skip: "Saltar al contenido", cv: "Descargar CV", email: "Correo electrónico", backHome: "Volver al inicio", backToTop: "Volver arriba", backProjects: "Volver a proyectos", next: "Siguiente proyecto", viewProject: "Explorar proyecto", exploreFeatures: "Explorar funcionalidades", previousImage: "Captura anterior", nextImage: "Captura siguiente", openImage: "Ampliar captura", close: "Cerrar", image: "Captura", gallery: "Capturas del proyecto", verify: "Verificar credencial" },
+  ui: { navigation: "Navegación principal", openMenu: "Abrir menú", closeMenu: "Cerrar menú", language: "Idioma", theme: "Tema", light: "Activar tema claro", dark: "Activar tema oscuro", skip: "Saltar al contenido", email: "Correo electrónico", backHome: "Volver al inicio", backToTop: "Volver arriba", backProjects: "Volver a proyectos", next: "Siguiente proyecto", viewProject: "Explorar proyecto", exploreFeatures: "Explorar funcionalidades", previousImage: "Captura anterior", nextImage: "Captura siguiente", openImage: "Ampliar captura", close: "Cerrar", image: "Captura", gallery: "Capturas del proyecto", verify: "Verificar credencial" },
   meta: { description: "Desarrollador de software con foco en backend, Java, Spring Boot y SQL. Explorá mis proyectos, aplicaciones empresariales y formación profesional." },
   hero: {
     available: "Disponible para oportunidades laborales", intro: "Hola, soy Mateo Beccan.",
@@ -84,12 +84,13 @@ const es = {
   },
   resume: {
     title: "Currículum vitae",
-    description: "Conocé mi perfil profesional, formación y experiencia en proyectos.",
+    description: "Podés solicitar mi CV por correo o escribirme por LinkedIn.",
     availableLanguages: "Idiomas disponibles",
     languages: { es: "Español", en: "Inglés" },
-    view: "Ver CV",
-    download: "Descargar PDF",
-    newTab: "se abre en una pestaña nueva",
+    request: "Solicitar CV",
+    requestLanguage: "Solicitar CV en español",
+    subject: "Solicitud de currículum — Mateo Beccan",
+    body: "Hola Mateo:\n\nMe interesa conocer más sobre tu perfil profesional y quisiera solicitar una copia de tu currículum en español.\n\nNombre:\nEmpresa u organización:\nMotivo de la solicitud:\n\nMuchas gracias.",
   },
   caseStudy: { problem: "Contexto y problema", solution: "Solución", role: "Mi rol", architecture: "Arquitectura técnica", flow: "Flujo de trabajo", features: "Funcionalidades principales", dataModel: "Modelo de datos", rules: "Reglas de negocio", decisions: "Decisiones técnicas", evidence: "Evidencia técnica", security: "Seguridad", testing: "Calidad de software", lessons: "Aprendizajes", stages: { implemented: "Implementado", development: "En desarrollo", design: "Diseño funcional" }, categories: { laundry: "Software de gestión empresarial", urban: "Gestión de reclamos urbanos", dealership: "Gestión comercial automotriz", career: "Compatibilidad laboral con IA", library: "Gestión bibliotecaria" }, statuses: { development: "En desarrollo", prototype: "Prototipo", academic: "Diseño académico", functional: "Versión funcional", released: "Versión publicada" }, types: { academic: "Proyecto académico", personal: "Proyecto personal", collaborative: "Proyecto colaborativo", hackathon: "Hackathon" } },
   engineeringStudy: { analysis: "Análisis y diseño", modules: "Solución y funcionalidades", implementation: "Implementación técnica", stack: "Stack tecnológico", rules: "Lógica y reglas de negocio" },
@@ -98,7 +99,7 @@ const es = {
 
 const en: typeof es = {
   nav: { home: "Home", about: "About", projects: "Projects", skills: "Technologies", education: "Education", contact: "Contact" },
-  ui: { navigation: "Main navigation", openMenu: "Open menu", closeMenu: "Close menu", language: "Language", theme: "Theme", light: "Switch to light theme", dark: "Switch to dark theme", skip: "Skip to content", cv: "Download CV", email: "Email", backHome: "Back to home", backToTop: "Back to top", backProjects: "Back to projects", next: "Next project", viewProject: "Explore project", exploreFeatures: "Explore features", previousImage: "Previous screenshot", nextImage: "Next screenshot", openImage: "Enlarge screenshot", close: "Close", image: "Screenshot", gallery: "Project screenshots", verify: "Verify credential" },
+  ui: { navigation: "Main navigation", openMenu: "Open menu", closeMenu: "Close menu", language: "Language", theme: "Theme", light: "Switch to light theme", dark: "Switch to dark theme", skip: "Skip to content", email: "Email", backHome: "Back to home", backToTop: "Back to top", backProjects: "Back to projects", next: "Next project", viewProject: "Explore project", exploreFeatures: "Explore features", previousImage: "Previous screenshot", nextImage: "Next screenshot", openImage: "Enlarge screenshot", close: "Close", image: "Screenshot", gallery: "Project screenshots", verify: "Verify credential" },
   meta: { description: "Software Developer focused on backend development, Java, Spring Boot, and SQL. Explore my software projects, business applications, and technical education." },
   hero: {
     available: "Open to work", intro: "Hi, I’m Mateo Beccan.",
@@ -179,13 +180,14 @@ const en: typeof es = {
     email: "Contact by email", remote: "Available for remote work",
   },
   resume: {
-    title: "Resume",
-    description: "Get to know my professional background, education, and project experience.",
+    title: "Résumé",
+    description: "Request my résumé by email or message me on LinkedIn.",
     availableLanguages: "Available languages",
     languages: { es: "Spanish", en: "English" },
-    view: "View Resume",
-    download: "Download PDF",
-    newTab: "opens in a new tab",
+    request: "Request résumé",
+    requestLanguage: "Request résumé in English",
+    subject: "Résumé request — Mateo Beccan",
+    body: "Hi Mateo,\n\nI would like to learn more about your professional background and request a copy of your résumé in English.\n\nName:\nCompany or organization:\nReason for the request:\n\nThank you.",
   },
   caseStudy: { problem: "Context and problem", solution: "Solution", role: "My role", architecture: "Technical architecture", flow: "Workflow", features: "Key features", dataModel: "Data model", rules: "Business rules", decisions: "Technical decisions", evidence: "Technical evidence", security: "Security", testing: "Software quality", lessons: "Lessons learned", stages: { implemented: "Implemented", development: "In development", design: "Functional design" }, categories: { laundry: "Business Management Software", urban: "Urban issue management", dealership: "Dealership operations", career: "AI-powered job matching", library: "Library management" }, statuses: { development: "In development", prototype: "Prototype", academic: "Academic design", functional: "Working version", released: "Released version" }, types: { academic: "Academic project", personal: "Personal project", collaborative: "Collaborative project", hackathon: "Hackathon" } },
   engineeringStudy: { analysis: "Analysis and design", modules: "Solution and features", implementation: "Technical implementation", stack: "Technology stack", rules: "Business logic and rules" },
