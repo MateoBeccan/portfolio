@@ -1,6 +1,6 @@
 import { strictEqual } from "node:assert";
 import { spawnSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmdirSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { test } from "node:test";
@@ -9,6 +9,33 @@ import { fileURLToPath } from "node:url";
 const script = fileURLToPath(new URL("./check-cv.mjs", import.meta.url));
 const legacy = ["", "cv", "example.pdf"].join("/");
 const fake = "%PDF-synthetic";
+const links = [
+  ["internal", ".next/server/app", 0],
+  ["cycle", ".next/static", 1],
+  ["outside", "../outside", 1],
+  ["missing", ".next/missing", 1],
+  ["hidden-document", "node_modules/fixture", 1],
+];
+for (const [name, source, status] of links) {
+  test("build link " + name, (t) => {
+    const base = mkdtempSync(join(tmpdir(), "portfolio-link-"));
+    const cwd = join(base, "project");
+    t.after(() => rmSync(base, { recursive: true }));
+    mkdirSync(join(base, "outside"));
+    for (const dir of [".next/server/app", ".next/static", "node_modules/fixture"]) {
+      mkdirSync(join(cwd, dir), { recursive: true });
+    }
+    writeFileSync(join(cwd, ".next/BUILD_ID"), "test");
+    writeFileSync(join(cwd, ".next/server/app/item.html"), "ok");
+    writeFileSync(join(cwd, "node_modules/fixture/item.bin"), fake);
+    const target = join(cwd, source);
+    if (name === "missing") mkdirSync(target);
+    symlinkSync(target, join(cwd, ".next/static/link"), "junction");
+    if (name === "missing") rmdirSync(target);
+    const result = spawnSync(process.execPath, [script, "--built"], { cwd });
+    strictEqual(result.status, status);
+  });
+}
 const cases = [
   ["public" + legacy, "dummy", 1],
   ["public/renamed.bin", fake, 1],

@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
-import { lstatSync, readFileSync, readdirSync } from "node:fs";
-import { join, sep } from "node:path";
+import { lstatSync, readFileSync, readdirSync, realpathSync, statSync } from "node:fs";
+import { isAbsolute, join, relative, sep } from "node:path";
 
 const known = new Set([
   "adbcb84b28c8be2cea3dbd70fbe0767fd67af66b6c7b18ec71f8f97eccc28210",
@@ -46,15 +46,36 @@ function inspect(path) {
   }
 }
 
+const root = realpathSync(".");
+const ancestors = new Set();
+
 function walk(dir) {
+  const real = realpathSync(dir);
+  if (ancestors.has(real)) return flag("Ciclo de directorios");
+  ancestors.add(real);
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     if (dir === "." && excluded.has(entry.name)) continue;
     if (dir === ".next" && ["cache", "dev"].includes(entry.name)) continue;
     const path = join(dir, entry.name);
-    if (entry.isSymbolicLink()) flag("Enlace simbólico sin verificar");
-    else if (entry.isDirectory()) walk(path);
-    else if (entry.isFile()) inspect(path);
+    let target = entry;
+    if (entry.isSymbolicLink()) {
+      // Vercel genera enlaces en el build. Inspeccionar el contenido bajo
+      // su nombre de salida, sin seguir enlaces del árbol de fuentes.
+      const dest = relative(root, realpathSync(path));
+      const parts = dest.split(sep);
+      if (!path.startsWith(".next" + sep) || isAbsolute(dest) ||
+          ![".next", "node_modules", "src", "public"].includes(parts[0]) ||
+          (parts[0] === ".next" && ["cache", "dev"].includes(parts[1]))) {
+        flag("Destino de enlace no permitido");
+        continue;
+      }
+      target = statSync(path);
+    }
+    if (target.isDirectory()) walk(path);
+    else if (target.isFile()) inspect(path);
+    else flag("Tipo de archivo no verificable");
   }
+  ancestors.delete(real);
 }
 
 try {
