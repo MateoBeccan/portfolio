@@ -55,7 +55,7 @@
           },
           {
             "target": [
-              ".hero-actions > a[download=\"Mateo_Beccan_CV_ES.pdf\"][href$=\"Mateo_Beccan_CV_ES.pdf\"][hreflang=\"es\"] > span"
+              ".hero-actions > a[download=\"redacted-ES\"][href$=\"redacted-ES\"][hreflang=\"es\"] > span"
             ],
             "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           },
@@ -311,7 +311,7 @@
           },
           {
             "target": [
-              ".hero-actions > a[download=\"Mateo_Beccan_CV_ES.pdf\"][href$=\"Mateo_Beccan_CV_ES.pdf\"][hreflang=\"es\"] > span"
+              ".hero-actions > a[download=\"redacted-ES\"][href$=\"redacted-ES\"][hreflang=\"es\"] > span"
             ],
             "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           },
@@ -567,7 +567,7 @@
           },
           {
             "target": [
-              ".hero-actions > a[download=\"Mateo_Beccan_CV_EN.pdf\"][href$=\"Mateo_Beccan_CV_EN.pdf\"][hreflang=\"en\"] > span"
+              ".hero-actions > a[download=\"redacted-EN\"][href$=\"redacted-EN\"][hreflang=\"en\"] > span"
             ],
             "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           },
@@ -823,7 +823,7 @@
           },
           {
             "target": [
-              ".hero-actions > a[download=\"Mateo_Beccan_CV_EN.pdf\"][href$=\"Mateo_Beccan_CV_EN.pdf\"][hreflang=\"en\"] > span"
+              ".hero-actions > a[download=\"redacted-EN\"][href$=\"redacted-EN\"][hreflang=\"en\"] > span"
             ],
             "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           },
@@ -1782,7 +1782,7 @@
           },
           {
             "target": [
-              ".hero-actions > a[download=\"Mateo_Beccan_CV_ES.pdf\"][href$=\"Mateo_Beccan_CV_ES.pdf\"][hreflang=\"es\"] > span"
+              ".hero-actions > a[download=\"redacted-ES\"][href$=\"redacted-ES\"][hreflang=\"es\"] > span"
             ],
             "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           },
@@ -2038,7 +2038,7 @@
           },
           {
             "target": [
-              ".hero-actions > a[download=\"Mateo_Beccan_CV_ES.pdf\"][href$=\"Mateo_Beccan_CV_ES.pdf\"][hreflang=\"es\"] > span"
+              ".hero-actions > a[download=\"redacted-ES\"][href$=\"redacted-ES\"][hreflang=\"es\"] > span"
             ],
             "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           },
@@ -2294,7 +2294,7 @@
           },
           {
             "target": [
-              ".hero-actions > a[download=\"Mateo_Beccan_CV_EN.pdf\"][href$=\"Mateo_Beccan_CV_EN.pdf\"][hreflang=\"en\"] > span"
+              ".hero-actions > a[download=\"redacted-EN\"][href$=\"redacted-EN\"][hreflang=\"en\"] > span"
             ],
             "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           },
@@ -2550,7 +2550,7 @@
           },
           {
             "target": [
-              ".hero-actions > a[download=\"Mateo_Beccan_CV_EN.pdf\"][href$=\"Mateo_Beccan_CV_EN.pdf\"][hreflang=\"en\"] > span"
+              ".hero-actions > a[download=\"redacted-EN\"][href$=\"redacted-EN\"][hreflang=\"en\"] > span"
             ],
             "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           },
@@ -3491,7 +3491,7 @@
           },
           {
             "target": [
-              ".hero-actions > a[download=\"Mateo_Beccan_CV_ES.pdf\"][href$=\"Mateo_Beccan_CV_ES.pdf\"][hreflang=\"es\"] > span"
+              ".hero-actions > a[download=\"redacted-ES\"][href$=\"redacted-ES\"][hreflang=\"es\"] > span"
             ],
             "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           },
@@ -3748,7 +3748,7 @@
           },
           {
             "target": [
-              ".hero-actions > a[download=\"Mateo_Beccan_CV_ES.pdf\"][href$=\"Mateo_Beccan_CV_ES.pdf\"][hreflang=\"es\"] > span"
+              ".hero-actions > a[download=\"redacted-ES\"][href$=\"redacted-ES\"][hreflang=\"es\"] > span"
             ],
             "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           },

@@ -5,16 +5,15 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type MouseEvent } from "react";
 import type { Dictionary } from "@/i18n/dictionary";
 import type { Locale } from "@/i18n/locales";
-import { profile, type ResumeDocument } from "@/data/profile";
+import { profile } from "@/data/profile";
 import BrandMark from "@/components/ui/BrandMark";
-import ResumeDownloadLink from "@/components/ui/ResumeDownloadLink";
+import ResumeRequestLink from "@/components/ui/ResumeRequestLink";
 
-export default function Navbar({ locale, nav, ui, cv, cvLanguage }: {
+export default function Navbar({ locale, nav, ui, resume }: {
   locale: Locale;
   nav: Dictionary["nav"];
   ui: Dictionary["ui"];
-  cv?: ResumeDocument;
-  cvLanguage?: string;
+  resume: Dictionary["resume"];
 }) {
   const pathname = usePathname();
   const navbar = useRef<HTMLElement>(null);
@@ -131,12 +130,6 @@ export default function Navbar({ locale, nav, ui, cv, cvLanguage }: {
       </div>
     );
   }
-  const cvLink = cv && cvLanguage && {
-    document: cv,
-    label: ui.cv,
-    language: cvLanguage,
-    showLanguage: cv.locale !== locale,
-  };
 
   return (
     <header className="site-header" data-scrolled={scrolled}>
@@ -164,7 +157,7 @@ export default function Navbar({ locale, nav, ui, cv, cvLanguage }: {
         <ul className="nav-links" ref={desktopLinks}>{sectionLinks()}</ul>
         <div className="nav-actions">
           <div className="nav-desktop-actions">
-            {cvLink && <ResumeDownloadLink {...cvLink} className="nav-cv" />}
+            <ResumeRequestLink locale={locale} copy={resume} className="nav-cv" />
             {languageSwitch()}
           </div>
           <button className="nav-control theme-button" type="button" onClick={changeTheme}>
@@ -190,7 +183,7 @@ export default function Navbar({ locale, nav, ui, cv, cvLanguage }: {
         </div>
         <div id="mobile-navigation" className="mobile-menu" data-open={menuOpen} inert={!menuOpen}>
           <ul className="mobile-links">{sectionLinks(true)}</ul>
-          {cvLink && <ResumeDownloadLink {...cvLink} className="nav-cv" onClick={() => closeMenu(true)} />}
+          <ResumeRequestLink locale={locale} copy={resume} className="nav-cv" onClick={() => closeMenu(true)} />
           {languageSwitch(true)}
         </div>
       </nav>
