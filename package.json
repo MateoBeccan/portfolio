@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "check:cv": "node scripts/check-cv.mjs",
+    "prebuild": "npm run check:cv",
+    "postbuild": "npm run check:cv -- --built",
     "dev": "next dev --webpack",
     "build": "next build --webpack",
     "start": "next start",
