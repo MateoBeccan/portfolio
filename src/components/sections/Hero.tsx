@@ -1,13 +1,13 @@
 import { ArrowDownRight, Braces, MapPin, Terminal } from "lucide-react";
-import { profile, type ResumeDocument } from "@/data/profile";
+import { profile } from "@/data/profile";
 import { dictionaries } from "@/i18n/dictionary";
 import type { Locale } from "@/i18n/locales";
 import SocialActions from "@/components/ui/SocialActions";
-import ResumeDownloadLink from "@/components/ui/ResumeDownloadLink";
+import ResumeRequestLink from "@/components/ui/ResumeRequestLink";
 import TechnicalText from "@/components/ui/TechnicalText";
 
-export default function Hero({ locale, cv }: { locale: Locale; cv?: ResumeDocument }) {
-  const { hero, nav, resume, ui } = dictionaries[locale];
+export default function Hero({ locale }: { locale: Locale }) {
+  const { hero, nav, resume } = dictionaries[locale];
   const [discipline, title] = profile.role.split(" ");
   return (
     <section className="hero" id="home" data-nav tabIndex={-1}>
@@ -20,13 +20,7 @@ export default function Hero({ locale, cv }: { locale: Locale; cv?: ResumeDocume
           <p className="hero-description">{hero.description}</p>
           <div className="action-row hero-actions">
             <a href="#projects" className="button primary">{hero.cta}<ArrowDownRight size={18} aria-hidden="true" /></a>
-            {cv && <ResumeDownloadLink
-              className="button secondary"
-              document={cv}
-              label={ui.cv}
-              language={resume.languages[cv.locale]}
-              showLanguage={cv.locale !== locale}
-            />}
+            <ResumeRequestLink locale={locale} copy={resume} className="button secondary" />
             <a href="#contact" className="button hero-contact">{nav.contact}</a>
           </div>
           <div className="hero-bottom">

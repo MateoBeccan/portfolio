@@ -1,4 +1,10 @@
 /portfolio-assets-private/
+/public/cv/
+/private-cv/
+/cv-backups/
+*.dpapi
+/docs/cv-privacy/
+/portfolio-audit-captures/
 /build/
 /.idea/
 .env*
