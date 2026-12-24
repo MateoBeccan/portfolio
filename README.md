@@ -52,20 +52,11 @@ Las páginas usan Server Components. La navegación interactiva, el tema y la ga
 - **Contacto.** El correo y los enlaces sociales se editan en `src/data/profile.ts`.
 - **Traducciones.** Actualizá ambos objetos en `src/i18n/dictionary.ts`. Los textos específicos de proyectos, formación y habilidades viven junto con sus datos.
 
-## Currículum descargable
+## Solicitudes de currículum
 
-Creá `public/cv/` y agregá solo las versiones aprobadas para el portfolio.
+Navbar y Hero abren un borrador de correo en el idioma activo. Contacto permite elegir español o inglés y ofrece LinkedIn como alternativa. Revisá el destinatario en `src/data/profile.ts` y las plantillas en `src/i18n/dictionary.ts`. El visitante decide si envía el mensaje.
 
-| Idioma | Archivo |
-| --- | --- |
-| Español | `public/cv/Mateo_Beccan_CV_ES.pdf` |
-| Inglés | `public/cv/Mateo_Beccan_CV_EN.pdf` |
-
-Para reemplazar una versión, conservá su nombre. Para sumar la versión ES o EN que falte, agregá el archivo con el nombre de la tabla. Si usás otro nombre de origen, editá `profile.cv` en `src/data/profile.ts` y conservá el nombre de descarga profesional. La ruta se configura desde `/cv/` y admite nombres sin espacios ni acentos. Volvé a compilar para que la portada estática recoja los cambios.
-
-El servidor verifica que el archivo exista dentro de `public/cv/`, sea un archivo regular, tenga extensión `.pdf` y contenga una cabecera y un cierre PDF coherentes. Navbar y Hero descargan la versión del idioma activo o, si falta, la única disponible con su idioma indicado. Contacto lista cada versión disponible, con el idioma activo primero, y ofrece apertura en una pestaña nueva y descarga. Si faltan ambas versiones válidas, las acciones y la tarjeta quedan ocultas.
-
-Todo archivo dentro de `public/` tiene una URL pública. Antes de copiar el PDF, abrilo en un visor y verificá el idioma, el contenido y los datos personales. Mantené los originales privados y las versiones anteriores fuera de `public/`.
+Guardá los currículums y sus respaldos fuera del repositorio. Reservá `public/certificates/` para credenciales públicas revisadas. Ejecutá `npm run check:cv` antes de compilar y `npm run check:cv -- --built` después de generar el build de producción.
 
 ## Desplegar en Vercel
 

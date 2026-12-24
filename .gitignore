@@ -49,5 +49,10 @@ Thumbs.db
 
 # Original screenshots kept outside the publishable site
 /portfolio-assets-private/
+/public/cv/
+/private-cv/
+/cv-backups/
+/docs/cv-privacy/
+*.dpapi
 
 debug.log
