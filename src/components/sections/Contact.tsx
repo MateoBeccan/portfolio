@@ -1,5 +1,5 @@
 import { FileText, Globe, MapPin } from "lucide-react";
-import ResumeRequestLink from "@/components/ui/ResumeRequestLink";
+import CVRequestButton from "@/components/resume-request/CVRequestButton";
 import SocialActions from "@/components/ui/SocialActions";
 import { profile } from "@/data/profile";
 import { dictionaries } from "@/i18n/dictionary";
@@ -31,11 +31,10 @@ export default function Contact({ locale }: { locale: Locale }) {
                 <li key={language} className={styles.version}>
                   <strong>{resume.languages[language]}</strong>
                   <div className={styles.resumeActions}>
-                    <ResumeRequestLink
+                    <CVRequestButton
                       locale={language}
-                      copy={dictionaries[language].resume}
+                      label={dictionaries[language].resume.requestLanguage}
                       className="button secondary"
-                      showLanguage
                     />
                   </div>
                 </li>

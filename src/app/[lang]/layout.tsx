@@ -1,3 +1,4 @@
+import CVRequestProvider from "@/components/resume-request/CVRequestProvider";
 import localFont from "next/font/local";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -34,8 +35,10 @@ export default async function Layout({ children, params }: LayoutProps<"/[lang]"
       <head><script dangerouslySetInnerHTML={{ __html: initializeTheme }} /></head>
       <body>
         <a className="skip-link" href="#main-content">{ui.skip}</a>
-        <Navbar locale={locale} nav={nav} ui={ui} resume={resume} />
-        {children}
+        <CVRequestProvider copy={resume}>
+          <Navbar locale={locale} nav={nav} ui={ui} resume={resume} />
+          {children}
+        </CVRequestProvider>
         <Footer locale={locale} />
       </body>
     </html>

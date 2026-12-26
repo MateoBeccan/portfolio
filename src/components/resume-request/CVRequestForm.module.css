@@ -1,0 +1,71 @@
+html:has(.dialog[open]) { overflow: hidden; }
+
+.dialog {
+  --error: #ffb3b8;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(39rem, 96vw);
+  max-width: none;
+  max-height: calc(var(--viewport, 100dvh) - 1.5rem);
+  padding: clamp(1rem, 4vw, 2rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scroll-padding-block: 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-large);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+:global([data-theme="light"]) .dialog { --error: #a21c34; }
+.dialog::backdrop { background: #020412ad; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .5rem; }
+.header h2 { font-size: clamp(1.45rem, 4vw, 1.875rem); letter-spacing: -.035em; }
+.dialog p { font-size: .9rem; color: var(--muted); }
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.4rem;
+}
+
+.wide { grid-column: 1 / -1; }
+.form label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .2rem .6rem;
+  margin-bottom: .375rem;
+  font-weight: 620;
+  font-size: .9rem;
+}
+.form label span { color: var(--muted); font-size: .8125rem; font-weight: 450; }
+.form :is(input, select, textarea) {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 2.875rem;
+  padding: .625rem .75rem;
+  border-radius: 9px;
+  border: 1px solid color-mix(in srgb, var(--muted) 75%, var(--border));
+  background: var(--background);
+  color: var(--text);
+  font-size: 1rem;
+}
+.form textarea { resize: vertical; }
+.form ::placeholder { color: var(--muted); opacity: 1; }
+.form [aria-invalid] { border-color: var(--error); }
+.form .error { color: var(--error); margin-top: .375rem; font-size: .85rem; }
+.form button { width: 100%; }
+.form button svg { flex: none; }
+.fallback { margin-top: .75rem; }
+
+@media (max-width: 39rem) {
+  .form { grid-template-columns: minmax(0, 1fr); }
+  .dialog { border-radius: var(--radius); }
+}
