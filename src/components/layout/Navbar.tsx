@@ -7,7 +7,7 @@ import type { Dictionary } from "@/i18n/dictionary";
 import type { Locale } from "@/i18n/locales";
 import { profile } from "@/data/profile";
 import BrandMark from "@/components/ui/BrandMark";
-import ResumeRequestLink from "@/components/ui/ResumeRequestLink";
+import CVRequestButton from "@/components/resume-request/CVRequestButton";
 
 export default function Navbar({ locale, nav, ui, resume }: {
   locale: Locale;
@@ -157,7 +157,7 @@ export default function Navbar({ locale, nav, ui, resume }: {
         <ul className="nav-links" ref={desktopLinks}>{sectionLinks()}</ul>
         <div className="nav-actions">
           <div className="nav-desktop-actions">
-            <ResumeRequestLink locale={locale} copy={resume} className="nav-cv" />
+            <CVRequestButton locale={locale} label={resume.request} className="nav-cv" />
             {languageSwitch()}
           </div>
           <button className="nav-control theme-button" type="button" onClick={changeTheme}>
@@ -183,7 +183,7 @@ export default function Navbar({ locale, nav, ui, resume }: {
         </div>
         <div id="mobile-navigation" className="mobile-menu" data-open={menuOpen} inert={!menuOpen}>
           <ul className="mobile-links">{sectionLinks(true)}</ul>
-          <ResumeRequestLink locale={locale} copy={resume} className="nav-cv" onClick={() => closeMenu(true)} />
+          <CVRequestButton locale={locale} label={resume.request} className="nav-cv" onClick={() => closeMenu(true)} returnFocus={toggle} />
           {languageSwitch(true)}
         </div>
       </nav>

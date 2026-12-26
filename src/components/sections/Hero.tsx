@@ -3,7 +3,7 @@ import { profile } from "@/data/profile";
 import { dictionaries } from "@/i18n/dictionary";
 import type { Locale } from "@/i18n/locales";
 import SocialActions from "@/components/ui/SocialActions";
-import ResumeRequestLink from "@/components/ui/ResumeRequestLink";
+import CVRequestButton from "@/components/resume-request/CVRequestButton";
 import TechnicalText from "@/components/ui/TechnicalText";
 
 export default function Hero({ locale }: { locale: Locale }) {
@@ -20,7 +20,7 @@ export default function Hero({ locale }: { locale: Locale }) {
           <p className="hero-description">{hero.description}</p>
           <div className="action-row hero-actions">
             <a href="#projects" className="button primary">{hero.cta}<ArrowDownRight size={18} aria-hidden="true" /></a>
-            <ResumeRequestLink locale={locale} copy={resume} className="button secondary" />
+            <CVRequestButton locale={locale} label={resume.request} className="button secondary" />
             <a href="#contact" className="button hero-contact">{nav.contact}</a>
           </div>
           <div className="hero-bottom">

@@ -22,7 +22,7 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npx --no-install next typegen && npx --no-install tsc --noEmit
-      - run: node --test scripts/check-cv.test.mjs
+      - run: node --test scripts/check-cv.test.mjs scripts/resume-request.test.mjs
       - run: npm run check:cv
       - run: npm run build
       - run: npm run check:cv -- --built
